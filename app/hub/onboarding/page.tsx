@@ -16,21 +16,8 @@ import {
 import { useI18n } from '@/components/I18nProvider';
 import { saveValueJourneyDone } from '@/lib/freedom/x-articles';
 import { defaultBibleVersion, isLanguage } from '@/lib/i18n/locale';
-import { safeNextPath } from '@/lib/auth/paths';
-import {
-  peekPendingCheckout,
-  premiumCheckoutPath,
-} from '@/lib/billing/checkout-intent';
+import { resumeAfterOnboarding } from '@/lib/onboarding/resume';
 import BrandLoader from '@/components/ui/BrandLoader';
-
-function resumeAfterOnboarding(): string {
-  if (typeof window === 'undefined') return '/hub/dashboard';
-  const q = new URLSearchParams(window.location.search).get('next');
-  if (q) return safeNextPath(q, '/hub/dashboard');
-  const pending = peekPendingCheckout();
-  if (pending) return premiumCheckoutPath(pending);
-  return '/hub/dashboard';
-}
 
 /** Slim onboarding: identity → focus → start (was 5 steps). */
 type Step = 1 | 2 | 3;
@@ -199,13 +186,21 @@ export default function OnboardingPage() {
         hasAcceptedLionCoach: true,
         onboardingCompleted: true,
       };
-      await saveProfile(payload);
+      // Local cache is written synchronously and is the source of truth; the
+      // Supabase upsert keeps running in the background (loadProfileAsync
+      // re-pushes local onboarding data if the server is still behind).
+      // Awaiting it kept the CTA on "Entering…" and this page on screen until
+      // the network answered (CP-35).
+      const saved = saveProfile(payload);
       const confirmed = loadProfile();
       if (!confirmed.onboardingCompleted) {
-        await saveProfile({ ...payload, onboardingCompleted: true });
+        void saveProfile({ ...payload, onboardingCompleted: true });
       }
       saveValueJourneyDone();
       router.push(resumeAfterOnboarding());
+      void saved.catch(() => {
+        /* local write already happened inside saveProfile */
+      });
     } catch {
       setSaveError(t('onboarding.saveError'));
       setSaving(false);

@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from 'react';
 import { signInWithGoogle } from '@/lib/auth/google-oauth';
-import { isGoogleGisEnabled, mountGoogleGisButton } from '@/lib/auth/google-gis';
+import { gisFailureBehavior, isGoogleGisEnabled, mountGoogleGisButton } from '@/lib/auth/google-gis';
 import { safeNextPath } from '@/lib/auth/paths';
 import { useI18n } from '@/components/I18nProvider';
 import { mapAuthError } from '@/lib/auth/paths';
@@ -24,6 +24,7 @@ function GoogleGisButton({ next = '/hub/dashboard', className = '', onError, dis
   const { t, lang } = useI18n();
   const ref = useRef<HTMLDivElement>(null);
   const [failed, setFailed] = useState(false);
+  const [attempt, setAttempt] = useState(0);
 
   useEffect(() => {
     const el = ref.current;
@@ -43,10 +44,32 @@ function GoogleGisButton({ next = '/hub/dashboard', className = '', onError, dis
     return () => {
       cancelled = true;
     };
-  }, [disabled, lang, next, onError]);
+  }, [disabled, lang, next, onError, attempt]);
 
-  // Script blocked / failed to load → fall back to the current OAuth flow.
-  if (failed) return <GoogleOAuthButton next={next} className={className} onError={onError} disabled={disabled} />;
+  // Script blocked / failed to load or initialize → clear error + retry.
+  // gisFailureBehavior() is 'error_with_retry': never the Supabase OAuth redirect,
+  // which would show "continue to <project>.supabase.co" again (CP-21/CP-23).
+  if (failed && gisFailureBehavior() === 'error_with_retry') {
+    return (
+      <div className={`w-full space-y-2 ${className}`}>
+        <p role="alert" className="text-xs text-center text-amber-400/90">
+          {t('auth.errGeneric')}
+        </p>
+        <button
+          type="button"
+          onClick={() => {
+            setFailed(false);
+            setAttempt((n) => n + 1);
+          }}
+          className="w-full inline-flex items-center justify-center gap-2 py-3 px-4 rounded-2xl border border-[var(--border-strong)] bg-white/[0.06] text-[#D8E1D9] text-sm font-semibold hover:bg-[var(--surface-active)] transition"
+          aria-label={t('auth.continueWithGoogle')}
+        >
+          <GoogleLogo className="w-4 h-4 shrink-0" />
+          <span>{t('auth.continueWithGoogle')}</span>
+        </button>
+      </div>
+    );
+  }
 
   if (disabled) {
     return (

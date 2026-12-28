@@ -13,6 +13,7 @@
  */
 
 import { createClient } from '@/lib/supabase/client';
+import { stampAfterGisSignIn } from '@/lib/auth/gis-profile-stamp';
 
 const GIS_SRC = 'https://accounts.google.com/gsi/client';
 
@@ -24,6 +25,15 @@ export function googleGisClientId(): string | null {
 
 export function isGoogleGisEnabled(): boolean {
   return googleGisClientId() !== null;
+}
+
+/**
+ * What the GIS button does when the GIS script fails to load or initialize.
+ * Never 'oauth': falling back to the Supabase OAuth redirect would send the
+ * user to Google showing "continue to <project>.supabase.co" again.
+ */
+export function gisFailureBehavior(): 'error_with_retry' {
+  return 'error_with_retry';
 }
 
 type GisCredentialResponse = { credential?: string };
@@ -109,7 +119,7 @@ export async function mountGoogleGisButton(
       }
       try {
         const supabase = createClient();
-        const { error } = await supabase.auth.signInWithIdToken({
+        const { data, error } = await supabase.auth.signInWithIdToken({
           provider: 'google',
           token: res.credential,
           nonce: nonce.raw,
@@ -118,6 +128,13 @@ export async function mountGoogleGisButton(
           opts.onError(error.message);
           return;
         }
+        // GIS skips /auth/callback: keep first-touch UTM + Google avatar/name.
+        // Best-effort, capped, never throws; navigation continues regardless.
+        await stampAfterGisSignIn(
+          supabase,
+          data?.user ?? data?.session?.user,
+          typeof document !== 'undefined' ? document.cookie : undefined
+        ).catch(() => {});
         opts.onSignedIn();
       } catch (e) {
         opts.onError(e instanceof Error ? e.message : 'No se pudo iniciar sesión con Google');

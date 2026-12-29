@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from 'react';
 import { signInWithGoogle } from '@/lib/auth/google-oauth';
-import { gisFailureBehavior, isGoogleGisEnabled, mountGoogleGisButton, observeGoogleGisButton, preloadGoogleGis } from '@/lib/auth/google-gis';
+import { GIS_RENDER_TIMEOUT_MS, gisFailureBehavior, isGoogleGisEnabled, mountGoogleGisButton, observeGoogleGisButton, preloadGoogleGis, resetPendingGoogleGis } from '@/lib/auth/google-gis';
 import { safeNextPath } from '@/lib/auth/paths';
 import { useI18n } from '@/components/I18nProvider';
 import { mapAuthError } from '@/lib/auth/paths';
@@ -27,17 +27,22 @@ function GoogleGisButton({ next = '/hub/dashboard', className = '', onError, dis
   const [attempt, setAttempt] = useState(0);
   const [ready, setReady] = useState(false);
 
+  // Parents pass inline callbacks; keep the latest one without remounting GIS.
+  const onErrorRef = useRef(onError);
+  useEffect(() => {
+    onErrorRef.current = onError;
+  }, [onError]);
+
   // Reset the ready state before rendering a new GIS configuration, so a stale
   // iframe container never shows as an empty gap.
-  const [rendered, setRendered] = useState({ disabled, lang, next, onError, attempt });
+  const [rendered, setRendered] = useState({ disabled, lang, next, attempt });
   if (
     rendered.disabled !== disabled ||
     rendered.lang !== lang ||
     rendered.next !== next ||
-    rendered.onError !== onError ||
     rendered.attempt !== attempt
   ) {
-    setRendered({ disabled, lang, next, onError, attempt });
+    setRendered({ disabled, lang, next, attempt });
     setReady(false);
   }
 
@@ -52,8 +57,17 @@ function GoogleGisButton({ next = '/hub/dashboard', className = '', onError, dis
     if (!el || disabled || failed) return;
     let cancelled = false;
     el.innerHTML = '';
+    const timer = window.setTimeout(() => {
+      if (cancelled) return;
+      cancelled = true;
+      stopObserving();
+      resetPendingGoogleGis();
+      setFailed(true);
+    }, GIS_RENDER_TIMEOUT_MS);
     const stopObserving = observeGoogleGisButton(el, () => {
-      if (!cancelled) setReady(true);
+      if (cancelled) return;
+      window.clearTimeout(timer);
+      setReady(true);
     });
     mountGoogleGisButton(el, {
       locale: lang,
@@ -62,16 +76,19 @@ function GoogleGisButton({ next = '/hub/dashboard', className = '', onError, dis
       onSignedIn: () => {
         window.location.assign(safeNextPath(next, '/hub/dashboard'));
       },
-      onError: (msg) => onError?.(mapAuthError(msg, lang)),
+      onError: (msg) => onErrorRef.current?.(mapAuthError(msg, lang)),
     }).catch(() => {
-      if (!cancelled) setFailed(true);
+      if (cancelled) return;
+      window.clearTimeout(timer);
+      setFailed(true);
     });
     return () => {
       cancelled = true;
+      window.clearTimeout(timer);
       stopObserving();
       el.innerHTML = '';
     };
-  }, [disabled, failed, lang, next, onError, attempt]);
+  }, [disabled, failed, lang, next, attempt]);
 
   // Script blocked / failed to load or initialize → clear error + retry.
   // gisFailureBehavior() is 'error_with_retry': never the Supabase OAuth redirect,
@@ -101,11 +118,13 @@ function GoogleGisButton({ next = '/hub/dashboard', className = '', onError, dis
   const showGis = ready && !disabled;
 
   // Same reserved height before accepting terms, while loading, and after GIS renders.
+  // Use opacity instead of visibility:hidden: GIS does not size the iframe while it is visibility:hidden.
   return (
-    <div className={`relative w-full h-[44px] ${className}`} aria-busy={!disabled && !ready}>
+    <div className={`relative w-full h-[44px] bg-transparent ${className}`} aria-busy={!disabled && !ready}>
       <div
         ref={ref}
-        className={`w-full flex justify-center items-center h-[44px] ${showGis ? '' : 'invisible'}`}
+        data-google-gis=""
+        className={`w-full flex justify-center items-center h-[44px] bg-transparent ${showGis ? '' : 'opacity-0 pointer-events-none'}`}
         aria-hidden={!showGis}
         inert={!showGis}
       />

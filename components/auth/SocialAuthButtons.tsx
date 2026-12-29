@@ -23,11 +23,13 @@ export default function SocialAuthButtons({
     <div className="space-y-2.5">
       <GoogleAuthButton next={next} onError={onError} disabled={!enabled} />
       <XAuthButton next={next} onError={onError} disabled={!enabled} />
-      {!enabled && (
-        <p className="text-[10px] text-amber-400/90 text-center">
-          {t('auth.acceptTermsRequired')}
-        </p>
-      )}
+      {/* Keep the warning's space after accepting terms to avoid moving the card. */}
+      <p
+        className={`text-[10px] text-amber-400/90 text-center ${enabled ? 'invisible' : ''}`}
+        aria-hidden={enabled || undefined}
+      >
+        {t('auth.acceptTermsRequired')}
+      </p>
       <div className="flex items-center gap-3 pt-1">
         <div className="h-px flex-1 bg-[var(--border-soft)]" />
         <span className="text-[10px] uppercase tracking-wider text-[var(--sage)]">

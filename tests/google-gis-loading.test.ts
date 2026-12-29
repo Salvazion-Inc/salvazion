@@ -21,6 +21,9 @@ function fakeDom() {
     const listeners = new Set<() => void>();
     return {
       listeners,
+      offsetWidth: 334,
+      offsetHeight: 44,
+      style: { setProperty() {} },
       addEventListener(_type: string, cb: () => void) { listeners.add(cb); },
       removeEventListener(_type: string, cb: () => void) { listeners.delete(cb); },
       load() { for (const cb of [...listeners]) cb(); },
@@ -29,7 +32,7 @@ function fakeDom() {
 
   g.window = {};
   g.document = {
-    createElement() { return {}; },
+    createElement() { return { remove() {} }; },
     head: { appendChild(s: Record<string, unknown>) { scripts.push(s); } },
   };
   g.MutationObserver = class {

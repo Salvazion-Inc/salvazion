@@ -13,7 +13,7 @@ Bienvenido, Green Lion King, a la lucha eterna.
 
 Has sido llamado. No por azar, sino por providencia divina: para pararte en la brecha donde la fe se encuentra con la carne y el espíritu enfrenta la tormenta de un mundo a la deriva.
 
-**Restaurar la Salvación, la Salud y la Libertad de la Persona Humana creada a imagen de Dios.** Este es nuestro propósito y la razón por la que existimos.
+**Restaurar la Salvación, la Salud y la Libertad a la Humanidad, defendiendo la Cultura Cristiana Occidental y el BioConservadurismo en una Guerra Espiritual.** Este es nuestro propósito y la razón por la que existimos.
 
 Esta bienvenida no es un folleto. Es el camino desde la primera convicción hasta ser un miembro que ora, entrena, aprende y sostiene la Plataforma.
 

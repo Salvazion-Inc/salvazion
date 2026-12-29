@@ -4,11 +4,11 @@ cover: ../.gitbook/assets/Salvazion App the platform that restores the human per
 coverY: 0
 ---
 
-# Restaurar Salvación, Salud y Libertad a la Persona Humana creada a imagen de Dios.
+# Restaurar la Salvación, la Salud y la Libertad a la Humanidad, defendiendo la Cultura Cristiana Occidental y el BioConservadurismo en una Guerra Espiritual.
 
 **Idioma:** [English](../README.md) · Español · [Português](../pt/README.md)
 
-Nuestro Propósito Transformador Masivo es **Restaurar Salvación, Salud y Libertad a la Persona Humana creada a imagen de Dios**, con una Comunidad Global que defiende la Cultura Cristiana Occidental y el BioConservadurismo en Guerra Espiritual.
+Nuestro Propósito Transformador Masivo es **Restaurar la Salvación, la Salud y la Libertad a la Humanidad, defendiendo la Cultura Cristiana Occidental y el BioConservadurismo en una Guerra Espiritual**, con una Comunidad Global que defiende la Cultura Cristiana Occidental y el BioConservadurismo en Guerra Espiritual.
 
 Es una declaración enorme y audaz. Inspira a los miembros de nuestra comunidad a mirar adelante, trabajar con pasión y concentrarse en este propósito: un futuro distinto mediante tecnologías exponenciales, innovación y proyectos al servicio de las personas.
 

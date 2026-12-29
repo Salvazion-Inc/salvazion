@@ -118,7 +118,7 @@ export function aiTxt(): string {
 Spec-Version: 1.0
 Site-Name: Salvazion
 Site-URL: ${SITE}
-Description: Salvazion is the freemium platform for Salvation, Health and Freedom. Purpose: Restore Salvation, Health and Freedom to the Human Person created in the image of God.
+Description: Salvazion is the freemium platform for Salvation, Health and Freedom. Purpose: Restore Salvation, Health and Freedom to Humanity, defending Western Christian Culture and BioConservatism in a Spiritual Warfare.
 Contact: info@salvazion.org
 Policy-URL: ${SITE}/llms.txt
 AI-JSON: ${SITE}/.well-known/ai.json
@@ -149,7 +149,7 @@ export function aiJson(): string {
         name: 'Salvazion',
         url: SITE,
         description:
-          'Restore Salvation, Health and Freedom to the Human Person created in the image of God.',
+          'Restore Salvation, Health and Freedom to Humanity, defending Western Christian Culture and BioConservatism in a Spiritual Warfare.',
         contact: 'info@salvazion.org',
       },
       policies: {

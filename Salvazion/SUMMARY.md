@@ -4,7 +4,7 @@
 
 ## 1. Learn the fundamentals
 
-* [Restore Salvation, Health and Freedom to the Human Person created in the image of God](readme.md)
+* [Restore Salvation, Health and Freedom to Humanity, defending Western Christian Culture and BioConservatism in a Spiritual Warfare](readme.md)
 * [Spiritual Warfare](spiritual-warfare.md)
 * [Western Christian Culture](western-christian-culture.md)
 * [BioConservatism vs Transhumanism](bioconservatism-vs-transhumanism.md)
@@ -36,7 +36,7 @@
 ## Bienvenida
 
 * [Bienvenida a Salvazion](es/README.md)
-* [Restaurar Salvación, Salud y Libertad a la Persona Humana creada a imagen de Dios.](es/purpose.md)
+* [Restaurar la Salvación, la Salud y la Libertad a la Humanidad, defendiendo la Cultura Cristiana Occidental y el BioConservadurismo en una Guerra Espiritual.](es/purpose.md)
 * [Guerra espiritual](es/spiritual-warfare.md)
 * [Cultura Cristiana Occidental](es/western-christian-culture.md)
 * [BioConservadurismo vs Transhumanismo](es/bioconservatism-vs-transhumanism.md)
@@ -56,7 +56,7 @@
 ## Bem-vindo
 
 * [Boas-vindas à Salvazion](pt/README.md)
-* [Restaurar Salvação, Saúde e Liberdade à Pessoa Humana criada à imagem de Deus.](pt/purpose.md)
+* [Restaurar a Salvação, a Saúde e a Liberdade à Humanidade, defendendo a Cultura Cristã Ocidental e o BioConservadorismo em uma Guerra Espiritual.](pt/purpose.md)
 * [Guerra espiritual](pt/spiritual-warfare.md)
 * [Cultura Cristã Ocidental](pt/western-christian-culture.md)
 * [BioConservadorismo vs Transumanismo](pt/bioconservatism-vs-transhumanism.md)

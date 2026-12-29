@@ -46,7 +46,7 @@ Subscribe to Premium
 Invite to the Community · hold $SALVAZION if you will
 ```
 
-**Restore Salvation, Health and Freedom to the Human Person created in the image of God.**
+**Restore Salvation, Health and Freedom to Humanity, defending Western Christian Culture and BioConservatism in a Spiritual Warfare.**
 
 {% hint style="success" %}
 Start the journey now: [https://salvazion.org/auth/signup](https://salvazion.org/auth/signup)

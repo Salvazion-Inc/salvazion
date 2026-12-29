@@ -1,6 +1,6 @@
 # Salvazion App
 
-**Purpose:** Restore Salvation, Health and Freedom to the Human Person created in the image of God.
+**Purpose:** Restore Salvation, Health and Freedom to Humanity, defending Western Christian Culture and BioConservatism in a Spiritual Warfare.
 
 Plataforma: **Salvation · Health · Freedom**. Coach: **Salvazion AI**. Comunidad y miembros: **Green Lion Kings**.
 

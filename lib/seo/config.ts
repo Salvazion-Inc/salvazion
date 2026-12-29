@@ -5,17 +5,17 @@ import { APP_URL, MARKETING_URL, SUPPORT_EMAIL, WELCOME_URL } from '@/lib/config
 
 /** Official purpose. English is the canonical statement. Keep it exact. */
 export const PURPOSE =
-  'Restore Salvation, Health and Freedom to the Human Person created in the image of God';
+  'Restore Salvation, Health and Freedom to Humanity, defending Western Christian Culture and BioConservatism in a Spiritual Warfare';
 
 /**
  * Canon translations of PURPOSE. Copy verbatim from canon/purpose.md.
  * Do not rephrase. The trailing period is added by the surface that shows the sentence.
  */
 export const PURPOSE_ES =
-  'Restaurar Salvación, Salud y Libertad a la Persona Humana creada a imagen de Dios';
+  'Restaurar la Salvación, la Salud y la Libertad a la Humanidad, defendiendo la Cultura Cristiana Occidental y el BioConservadurismo en una Guerra Espiritual';
 
 export const PURPOSE_PT =
-  'Restaurar Salvação, Saúde e Liberdade à Pessoa Humana criada à imagem de Deus';
+  'Restaurar a Salvação, a Saúde e a Liberdade à Humanidade, defendendo a Cultura Cristã Ocidental e o BioConservadorismo em uma Guerra Espiritual';
 
 /**
  * Home hero, three visual lines. Joined with spaces they are the official
@@ -25,17 +25,17 @@ export const PURPOSE_HERO_LINES = {
   en: [
     'Restore Salvation,',
     'Health and Freedom',
-    'to the Human Person created in the image of God.',
+    'to Humanity, defending Western Christian Culture and BioConservatism in a Spiritual Warfare.',
   ],
   es: [
-    'Restaurar Salvación,',
-    'Salud y Libertad',
-    'a la Persona Humana creada a imagen de Dios.',
+    'Restaurar la Salvación,',
+    'la Salud y la Libertad',
+    'a la Humanidad, defendiendo la Cultura Cristiana Occidental y el BioConservadurismo en una Guerra Espiritual.',
   ],
   pt: [
-    'Restaurar Salvação,',
-    'Saúde e Liberdade',
-    'à Pessoa Humana criada à imagem de Deus.',
+    'Restaurar a Salvação,',
+    'a Saúde e a Liberdade',
+    'à Humanidade, defendendo a Cultura Cristã Ocidental e o BioConservadorismo em uma Guerra Espiritual.',
   ],
 } as const;
 

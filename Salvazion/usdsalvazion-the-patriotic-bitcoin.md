@@ -8,7 +8,7 @@ coverY: 0
 
 Now that you know our purpose, the values ​​we uphold, and the legacy we're building, we'll explain why [$SALVAZION](https://salvazion.org/) will become the Patriotic Bitcoin.
 
-The original vision of [Bitcoin](https://x.com/salvazion_/status/1807111472788427212) as a decentralized, peer-to-peer electronic cash system—free from central authority and resistant to censorship—has been increasingly compromised by institutional capture and centralization trends. [Globalist metacapitalists](https://x.com/salvazion_/status/1811239476141621524), exemplified by firms like BlackRock, have amassed significant influence over Bitcoin through ETFs and corporate holdings, including stakes in major Bitcoin accumulators like MicroStrategy.&#x20;
+The original vision of [Bitcoin](https://x.com/salvazion_/status/1807111472788427212) as a decentralized, peer-to-peer electronic cash system, free from central authority and resistant to censorship, has been increasingly compromised by institutional capture and centralization trends. [Globalist metacapitalists](https://x.com/salvazion_/status/1811239476141621524), exemplified by firms like BlackRock, have amassed significant influence over Bitcoin through ETFs and corporate holdings, including stakes in major Bitcoin accumulators like MicroStrategy.&#x20;
 
 This shift undermines Bitcoin's core principles of sovereignty and decentralization, necessitating a "Patriotic Bitcoin", which defends [Western Christian Culture](https://x.com/salvazion_/status/1807967743334809802), [BioConservatism](https://x.com/salvazion_/status/1802079760178098600) and Anti-Globalist Woke.
 
@@ -58,7 +58,7 @@ Centralization paths, as analyzed in 2025 reports, show Bitcoin's interest wanin
 
 Without intervention, Bitcoin could fully devolve into a Wall Street proxy, losing its utility as a decentralized store of value.
 
-In summary, Bitcoin's capture by entities like BlackRock—through massive ETF holdings and stakes in firms like MicroStrategy—has rendered it insufficiently decentralized, serving globalist interests over individual or national empowerment.&#x20;
+In summary, Bitcoin's capture by entities like BlackRock, through massive ETF holdings and stakes in firms like MicroStrategy, has rendered it insufficiently decentralized, serving globalist interests over individual or national empowerment.&#x20;
 
 A Patriotic Bitcoin is essential to restore true sovereignty, protect against centralization, and align digital finance with patriotic values, preventing the original cryptocurrency from becoming just another tool of the elite.
 

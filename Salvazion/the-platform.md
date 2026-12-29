@@ -4,14 +4,14 @@ cover: .gitbook/assets/Salvazion App the platform that restores the human person
 coverY: 0
 description: >-
   One Platform for Salvation, Health and Freedom. Habits, scores, community and
-  economic sovereignty on Solana — in your pocket.
+  economic sovereignty on Solana, in your pocket.
 ---
 
 # The Salvazion Platform
 
 The secular world splits the human person into apps, feeds and subscriptions. Faith in one tab. Fitness in another. News in a third. Money in a fourth.
 
-**Salvazion gives them back — in one Platform.**
+**Salvazion gives them back in one Platform.**
 
 Salvation, Health and Freedom live together: habits, scores, community and economic sovereignty on Solana. This is not a meme. It is a spiritual and cultural revival you can practice every day.
 
@@ -25,11 +25,11 @@ The **logo** is Salvazion. The **community** and its members are **Green Lion Ki
 
 | Pillar | The wound | The gift |
 | ------ | --------- | -------- |
-| **Salvation** | Prayer was replaced by mood. The Cross, by wellness. | The Word first: offline Bible, prayer by priority, daily devotion and a Salvation score — not vibes without a Cross. |
-| **Health** | The body is ignored — or treated as a machine to upgrade. | The body is a temple: sleep, food, sun, sensors and wearables serving the person, not replacing them. |
-| **Freedom** | Feeds capture your attention, your community and your money. | Judgment, the Community and economic sovereignty on Solana — books, long-form and people, not another scroll. |
+| **Salvation** | Prayer was replaced by mood. The Cross, by wellness. | The Word first: offline Bible, prayer by priority, daily devotion and a Salvation score, not vibes without a Cross. |
+| **Health** | The body is ignored, or treated as a machine to upgrade. | The body is a temple: sleep, food, sun, sensors and wearables serving the person, not replacing them. |
+| **Freedom** | Feeds capture your attention, your community and your money. | Judgment, the Community and economic sovereignty on Solana, books, long-form and people, not another scroll. |
 
-**Salvazion AI** helps you achieve the purpose you wrote — or find it if it is still blank. It motivates you to raise your Global Score and to use the Platform at full potential. Firm and hopeful. Not a soft chatbot. A call to become a Green Lion King.
+**Salvazion AI** helps you achieve the purpose you wrote, or find it if it is still blank. It motivates you to raise your Global Score and to use the Platform at full potential. Firm and hopeful. Not a soft chatbot. A call to become a Green Lion King.
 
 ## What you get on day one (Free)
 

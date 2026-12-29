@@ -305,8 +305,8 @@ function buildFunnel(opts: {
       labelEs: 'Activados (onboarding)',
       labelEn: 'Activated (onboarding)',
       count: onboardedAccounts,
-      noteEs: 'Completaron onboarding — listos para valor Premium.',
-      noteEn: 'Finished onboarding — ready for Premium value.',
+      noteEs: 'Completaron onboarding, listos para valor Premium.',
+      noteEn: 'Finished onboarding, ready for Premium value.',
     },
     {
       id: 'billing_identity',
@@ -378,8 +378,8 @@ function buildInsights(k: {
 
   if (k.appUsersWithX > 0) {
     out.push({
-      es: `${k.appUsersWithX} cuenta(s) con X vinculado — canal de identidad social activo.`,
-      en: `${k.appUsersWithX} account(s) with X linked — social identity channel active.`,
+      es: `${k.appUsersWithX} cuenta(s) con X vinculado, canal de identidad social activo.`,
+      en: `${k.appUsersWithX} account(s) with X linked, social identity channel active.`,
     });
   }
 
@@ -399,8 +399,8 @@ function buildInsights(k: {
 
   if (k.canceled30d > 0) {
     out.push({
-      es: `${k.canceled30d} cancelaciones en 30 días — revisar causa (precio, valor percibido, fallos de cobro).`,
-      en: `${k.canceled30d} cancellations in 30 days — review why (price, perceived value, failed payments).`,
+      es: `${k.canceled30d} cancelaciones en 30 días, revisar causa (precio, valor percibido, fallos de cobro).`,
+      en: `${k.canceled30d} cancellations in 30 days, review why (price, perceived value, failed payments).`,
     });
   }
 
@@ -413,15 +413,15 @@ function buildInsights(k: {
 
   if (!k.sources.stripe) {
     out.push({
-      es: 'Stripe no configurado — no hay verdad de ingresos.',
-      en: 'Stripe not configured — no revenue truth.',
+      es: 'Stripe no configurado, no hay verdad de ingresos.',
+      en: 'Stripe not configured, no revenue truth.',
     });
   }
 
   if (!k.sources.supabase) {
     out.push({
-      es: 'Supabase service role ausente — embudo de cuentas incompleto.',
-      en: 'Supabase service role missing — account funnel incomplete.',
+      es: 'Supabase service role ausente, embudo de cuentas incompleto.',
+      en: 'Supabase service role missing, account funnel incomplete.',
     });
   }
 

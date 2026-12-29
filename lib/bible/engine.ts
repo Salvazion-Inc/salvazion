@@ -152,7 +152,7 @@ export async function getChapter(
       language,
       version:
         language === 'original'
-          ? versionLabelFor(language, book) + ' — muestra'
+          ? versionLabelFor(language, book) + 'muestra'
           : sample.version,
     };
     chapterCache.set(cacheKey, chapterData);
@@ -172,7 +172,7 @@ export async function getChapter(
     bookId,
     chapter,
     language,
-    version: versionLabelFor(language, book) + ' — cargando dataset',
+    version: versionLabelFor(language, book) + 'cargando dataset',
     verses: [
       {
         number: 1,

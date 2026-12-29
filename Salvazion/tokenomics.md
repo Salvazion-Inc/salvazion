@@ -25,9 +25,9 @@ Buy it from the landing or from [salvazion.org/hub/swap](https://salvazion.org/h
 
 ## Utility today (what the Platform actually does)
 
-* **Access key** — $SALVAZION on-chain in the wallet you link unlocks **2× Free AI limits** (coach, voice, devotionals, meal vision, cineanthropometry).
-* **In-Platform swap** — Jupiter routing. You trade. The Platform does not custody.
-* **Signal** — you are not only a user. You are economically inside the same fight the Purpose names.
+* **Access key**: $SALVAZION on-chain in the wallet you link unlocks **2× Free AI limits** (coach, voice, devotionals, meal vision, cineanthropometry).
+* **In-Platform swap**: Jupiter routing. You trade. The Platform does not custody.
+* **Signal**: you are not only a user. You are economically inside the same fight the Purpose names.
 
 Premium (Stripe, USD) and $SALVAZION are complementary:
 
@@ -41,7 +41,7 @@ Hold the token if you want sovereignty and a bigger Free ceiling. Subscribe to [
 
 ## Why a Patriotic Bitcoin
 
-Bitcoin’s original promise — peer-to-peer cash, no masters — has been captured by the same metacapital that hollows nations. $SALVAZION exists so this community can hold a monetary instrument that is **not neutral** about Christendom, the body, and the nation.
+Bitcoin’s original promise, peer-to-peer cash, no masters, has been captured by the same metacapital that hollows nations. $SALVAZION exists so this community can hold a monetary instrument that is **not neutral** about Christendom, the body, and the nation.
 
 Read the full thesis: [$SALVAZION: The Patriotic Bitcoin](usdsalvazion-the-patriotic-bitcoin.md).
 

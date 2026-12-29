@@ -353,7 +353,7 @@ export default function GroupDashboard({ initial }: { initial: LiveDashboard }) 
             </article>
             <article className="plate">
               <span className="kicker">Mapucoin · noche mediana</span>
-              <div className="figure">{nightUsd != null ? usd(nightUsd) : '—'}</div>
+              <div className="figure">{nightUsd != null ? usd(nightUsd) : '-'}</div>
               <div className="sub">
                 {nightMedian == null
                   ? 'El catálogo de Mapucoin no respondió en esta lectura.'
@@ -367,7 +367,7 @@ export default function GroupDashboard({ initial }: { initial: LiveDashboard }) 
             </article>
             <article className="plate">
               <span className="kicker">Kaenz · salida de entrada</span>
-              <div className="figure">{yachtAvg != null ? usd(yachtAvg) : '—'}</div>
+              <div className="figure">{yachtAvg != null ? usd(yachtAvg) : '-'}</div>
               <div className="sub">
                 {yachtAvg == null
                   ? 'La API de yates no respondió en esta lectura.'
@@ -441,19 +441,19 @@ export default function GroupDashboard({ initial }: { initial: LiveDashboard }) 
               <ul className="stat-list">
                 <li>
                   <span>Yates con precio</span>
-                  <strong>{data.kaenz.ok ? int(yachts.length) : '—'}</strong>
+                  <strong>{data.kaenz.ok ? int(yachts.length) : '-'}</strong>
                 </li>
                 <li>
                   <span>Huéspedes a la vez</span>
-                  <strong>{data.kaenz.ok ? int(guestsAtOnce) : '—'}</strong>
+                  <strong>{data.kaenz.ok ? int(guestsAtOnce) : '-'}</strong>
                 </li>
                 <li>
                   <span>Marinas en el mapa</span>
-                  <strong>{data.kaenz.mapHubs != null ? int(data.kaenz.mapHubs) : '—'}</strong>
+                  <strong>{data.kaenz.mapHubs != null ? int(data.kaenz.mapHubs) : '-'}</strong>
                 </li>
                 <li>
                   <span>Marinas en el checkout</span>
-                  <strong>{data.kaenz.ok ? int(data.kaenz.checkoutMarinas.length) : '—'}</strong>
+                  <strong>{data.kaenz.ok ? int(data.kaenz.checkoutMarinas.length) : '-'}</strong>
                 </li>
               </ul>
               <p className="read">
@@ -474,23 +474,23 @@ export default function GroupDashboard({ initial }: { initial: LiveDashboard }) 
               <ul className="stat-list">
                 <li>
                   <span>Cápsulas con tarifa</span>
-                  <strong>{data.mapucoin.ok ? int(capsules.length) : '—'}</strong>
+                  <strong>{data.mapucoin.ok ? int(capsules.length) : '-'}</strong>
                 </li>
                 <li>
                   <span>Camas publicadas</span>
-                  <strong>{data.mapucoin.ok ? int(beds) : '—'}</strong>
+                  <strong>{data.mapucoin.ok ? int(beds) : '-'}</strong>
                 </li>
                 <li>
                   <span>Destinos / áreas protegidas</span>
                   <strong>
                     {data.mapucoin.ok
                       ? `${int(data.mapucoin.destinations)} / ${int(data.mapucoin.parks)}`
-                      : '—'}
+                      : '-'}
                   </strong>
                 </li>
                 <li>
                   <span>Partners aprobados</span>
-                  <strong>{data.mapucoin.partners == null ? '—' : int(data.mapucoin.partners)}</strong>
+                  <strong>{data.mapucoin.partners == null ? '-' : int(data.mapucoin.partners)}</strong>
                 </li>
               </ul>
               <p className="read">
@@ -698,7 +698,7 @@ export default function GroupDashboard({ initial }: { initial: LiveDashboard }) 
                       <tr key={item.name}>
                         <td>{item.name}</td>
                         <td>{item.marina}</td>
-                        <td className="num">{item.ft || '—'}</td>
+                        <td className="num">{item.ft || '-'}</td>
                         <td className="num">{item.guests}</td>
                         <td className="num">{item.hours}</td>
                         <td className="num">{usd(item.price)}</td>
@@ -725,7 +725,7 @@ export default function GroupDashboard({ initial }: { initial: LiveDashboard }) 
                 </article>
                 <article className="op">
                   <span>Mapa</span>
-                  <b>{data.kaenz.mapHubs != null ? int(data.kaenz.mapHubs) : '—'}</b>
+                  <b>{data.kaenz.mapHubs != null ? int(data.kaenz.mapHubs) : '-'}</b>
                   <span>
                     {data.kaenz.mapHubs != null
                       ? 'Marinas y puertos. La oferta con precio sigue en el checkout.'
@@ -919,14 +919,14 @@ export default function GroupDashboard({ initial }: { initial: LiveDashboard }) 
               <div className="cols-3">
                 <article className="op">
                   <span>Piso</span>
-                  <b>{floor ? clp(floor.price) : '—'}</b>
+                  <b>{floor ? clp(floor.price) : '-'}</b>
                   <span>
                     {floor ? `${floor.name}, ${floor.place}. ${floor.land}.` : 'Sin tarifa en esta lectura.'}
                   </span>
                 </article>
                 <article className="op">
                   <span>Antártica</span>
-                  <b>{polarCapsules.length ? pct(polarShare * 100, 100) : '—'}</b>
+                  <b>{polarCapsules.length ? pct(polarShare * 100, 100) : '-'}</b>
                   <span>
                     {polarCapsules.length
                       ? `${polarCapsules.map((item) => item.name).join(', ')}, ${clp(polarCapsules[0].price)}, es esa parte del techo de una noche.`

@@ -205,7 +205,7 @@ Open the platform and grow with me in faith, family and virtue:
 
 ${params.inviteUrl}
 
-— ${params.inviterName}
+${params.inviterName}
 #Salvazion #GreenLionKings`;
   }
   if (lang === 'pt') {
@@ -217,7 +217,7 @@ Entre na plataforma e cresçamos juntos em fé, família e virtude:
 
 ${params.inviteUrl}
 
-— ${params.inviterName}
+${params.inviterName}
 #Salvazion #GreenLionKings`;
   }
   return `¡Únete a la Comunidad en Salvazion!
@@ -228,7 +228,7 @@ Entra a la plataforma y crezcamos juntos en fe, familia y virtud:
 
 ${params.inviteUrl}
 
-— ${params.inviterName}
+${params.inviterName}
 #Salvazion #GreenLionKings`;
 }
 

@@ -11,7 +11,7 @@ description: Uma só Plataforma para Salvação, Saúde e Liberdade. Hábitos, s
 
 O mundo secular te parte em pedaços: a fé numa aba, o corpo noutra, as notícias numa terceira, o dinheiro numa quarta.
 
-**A Salvazion os devolve — em uma só Plataforma.**
+**A Salvazion os devolve em uma só Plataforma.**
 
 Salvation, Health e Freedom vivem juntas: hábitos, scores, comunidade e soberania econômica na Solana. Não é um meme. É um avivamento que se pratica todos os dias.
 
@@ -25,11 +25,11 @@ O **logo** é Salvazion. A **comunidade** e seus membros são **Green Lion Kings
 
 | Pilar | A ferida | O dom |
 | ----- | -------- | ----- |
-| **Salvation** | A oração foi trocada pelo humor. A Cruz, pelo wellness. | A Palavra primeiro: Bíblia offline, oração por prioridade, devocional e um score Salvation — não vibrações sem Cruz. |
-| **Health** | O corpo é ignorado — ou tratado como uma máquina a melhorar. | O corpo é templo: sono, comida, sol, sensores e wearables a serviço da pessoa, não no lugar dela. |
-| **Freedom** | Os feeds capturam sua atenção, sua comunidade e seu dinheiro. | Critério, a Comunidade e soberania econômica na Solana — livros, long-form e pessoas, não mais um scroll. |
+| **Salvation** | A oração foi trocada pelo humor. A Cruz, pelo wellness. | A Palavra primeiro: Bíblia offline, oração por prioridade, devocional e um score Salvation, não vibrações sem Cruz. |
+| **Health** | O corpo é ignorado, ou tratado como uma máquina a melhorar. | O corpo é templo: sono, comida, sol, sensores e wearables a serviço da pessoa, não no lugar dela. |
+| **Freedom** | Os feeds capturam sua atenção, sua comunidade e seu dinheiro. | Critério, a Comunidade e soberania econômica na Solana, livros, long-form e pessoas, não mais um scroll. |
 
-**Salvazion AI** ajuda você a cumprir o propósito que escreveu — ou a encontrá-lo se ainda estiver em branco. Motiva você a subir o Score Global e a tirar o máximo da Plataforma. Firme e com esperança. Não é um chatbot mole. É um chamado a ser Green Lion King.
+**Salvazion AI** ajuda você a cumprir o propósito que escreveu, ou a encontrá-lo se ainda estiver em branco. Motiva você a subir o Score Global e a tirar o máximo da Plataforma. Firme e com esperança. Não é um chatbot mole. É um chamado a ser Green Lion King.
 
 ## O que você tem no dia um (Grátis)
 

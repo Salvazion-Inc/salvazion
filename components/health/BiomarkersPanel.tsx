@@ -61,7 +61,7 @@ const CATEGORY_META: Record<
     blurbEs:
       'Hidratación y calidad de comidas según tus registros. Orientan hábitos; no reemplazan nutrición clínica.',
     blurbEn:
-      'Hydration and meal quality from your logs. Habit guidance — not clinical nutrition advice.',
+      'Hydration and meal quality from your logs. Habit guidance, not clinical nutrition advice.',
     blurbPt:
       'Hidratação e qualidade das refeições segundo os seus registros. Orientam hábitos; não substituem nutrição clínica.',
     indexEs: 'Índice alimentación',
@@ -215,7 +215,7 @@ export default function BiomarkersPanel({
                 </div>
                 <div className="text-right shrink-0">
                   <p className={`text-sm font-bold tabular-nums ${biomarkerStatusColor(bm.status)}`}>
-                    {bm.score != null ? `${bm.score}` : '—'}
+                    {bm.score != null ? `${bm.score}` : '-'}
                     {bm.score != null && bm.unit === '/100' ? (
                       <span className="text-[10px] font-normal text-[var(--sage)]">/100</span>
                     ) : null}

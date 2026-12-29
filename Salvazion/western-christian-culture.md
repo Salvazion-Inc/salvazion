@@ -8,7 +8,7 @@ coverY: 0
 
 # Western Christian Culture
 
-[Western Christian Culture](https://x.com/salvazion_/status/1807967743334809802)—rooted in Judeo-Christian ethics, classical philosophy, and institutions like the family, church, and rule of law—has shaped much of modern civilization, from human rights to scientific inquiry. However, it faces existential threats from secularization, demographic shifts, ideological subversion, and institutional decay. Below, we outline the primary dangers and their cascading problems, supported by observable trends and data.
+[Western Christian Culture](https://x.com/salvazion_/status/1807967743334809802), rooted in Judeo-Christian ethics, classical philosophy, and institutions like the family, church, and rule of law, has shaped much of modern civilization, from human rights to scientific inquiry. However, it faces existential threats from secularization, demographic shifts, ideological subversion, and institutional decay. Below, we outline the primary dangers and their cascading problems, supported by observable trends and data.
 
 **1. Secularization and Declining Religious Practice**
 
@@ -20,7 +20,7 @@ coverY: 0
 
 **2. Demographic Collapse and Immigration Imbalances**
 
-* The Danger: Native Western birth rates are below replacement (1.5-1.8 in EU/US vs. 2.1 needed), driven by cultural shifts prioritizing careerism, abortion (over 73 million annually worldwide, per WHO), and delayed marriage. Meanwhile, high-immigration from non-Christian regions (e.g., Muslim-majority countries) alters cultural demographics—Europe's Muslim population projected to reach 8-14% by 2050 (Pew).
+* The Danger: Native Western birth rates are below replacement (1.5-1.8 in EU/US vs. 2.1 needed), driven by cultural shifts prioritizing careerism, abortion (over 73 million annually worldwide, per WHO), and delayed marriage. Meanwhile, high-immigration from non-Christian regions (e.g., Muslim-majority countries) alters cultural demographics, Europe's Muslim population projected to reach 8-14% by 2050 (Pew).
 * Problems Entailed:
   * Cultural Displacement: Historic Christian symbols (e.g., crosses in public spaces) are removed to avoid offending minorities, as in France's laïcité laws or UK's school policies.
   * Erosion of National Identity: Without a Christian core, nations lose unifying narratives; see Sweden's rising no-go zones or Germany's debates over church conversions to mosques.
@@ -44,7 +44,7 @@ coverY: 0
 
 Broader Implications and Path ForwardIf unchecked, these threats could render Western Christian culture a museum piece by mid-century: a hollow shell of cathedrals amid secular sprawl, with fragmented societies prone to authoritarianism or collapse (echoing Rome's fall).
 
-Revival requires intentional counter-measures—family renewal, education reform, cultural re-engagement—but the window narrows as demographic and ideological tides accelerate. This isn't alarmism; it's pattern recognition from history and data. The stakes are the soul of the West itself.
+Revival requires intentional counter-measures, family renewal, education reform, cultural re-engagement, but the window narrows as demographic and ideological tides accelerate. This isn't alarmism; it's pattern recognition from history and data. The stakes are the soul of the West itself.
 
 The Salvazion Platform is one of those counter-measures: Scripture, body, formation and a paying remnant in one place.
 

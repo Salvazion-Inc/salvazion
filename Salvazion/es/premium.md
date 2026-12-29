@@ -2,7 +2,7 @@
 icon: crown
 cover: .gitbook/assets/Banner $Salvazion 2026.png
 coverY: 0
-description: Salvazion Premium — las 10 claves de Gratis más 9 profundidades. $49 / mes o $39 / mes anual.
+description: Salvazion Premium: las 10 claves de Gratis más 9 profundidades. $49 / mes o $39 / mes anual.
 ---
 
 # Salvazion Premium
@@ -22,12 +22,12 @@ Los cobros van por Stripe a nombre de **Salvazion, Inc.** Cancela o cambia de pl
 | Plan | Precio | Para quién |
 | ---- | ------ | ---------- |
 | **Gratis** | $0 | Las 10 claves de la Plataforma |
-| **Premium mensual** | **$49 / mes** | Todo lo de Gratis más 9 profundidades — menos que una hora con un entrenador, un nutricionista o un director espiritual |
+| **Premium mensual** | **$49 / mes** | Todo lo de Gratis más 9 profundidades, menos que una hora con un entrenador, un nutricionista o un director espiritual |
 | **Premium anual** | **$39 / mes** equivalente (**$468 / año**) | Mejor valor |
 
 Si mantienes **$SALVAZION** on-chain en Gratis, tus cupos Free de IA se **duplican**. Eso no es Premium. Premium quita el techo.
 
-## Gratis — 10 claves
+## Gratis: 10 claves
 
 1. 3 Hubs y un score global para lograr tu propósito
 2. Agenda avanzada para tu desarrollo integral (Espiritual, Físico y Mental)
@@ -40,10 +40,10 @@ Si mantienes **$SALVAZION** on-chain en Gratis, tus cupos Free de IA se **duplic
 9. Mapa dron 360° de iglesias y asambleas cerca de tu hogar
 10. **Salvazion AI** que te ayuda a vivir tu propósito, subir el Score Global y sacar el máximo de la Plataforma
 
-## Premium — todo lo de Gratis, más 9 profundidades
+## Premium: todo lo de Gratis, más 9 profundidades
 
-1. Todo lo de Gratis — las 10 claves, sin soltar un pilar
-2. Coach **Salvazion AI** ilimitado — propósito, Score Global y Plataforma
+1. Todo lo de Gratis, las 10 claves, sin soltar un pilar
+2. Coach **Salvazion AI** ilimitado, propósito, Score Global y Plataforma
 3. Voz Salvazion AI ilimitada
 4. Devocionales IA ilimitados
 5. Composición corporal ilimitada

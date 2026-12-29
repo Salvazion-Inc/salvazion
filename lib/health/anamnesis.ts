@@ -297,8 +297,8 @@ export function autofillAnamnesis(
     toxicHabits: fill(
       cur.remote.toxicHabits,
       es
-        ? 'Tabaco: no declarado · Alcohol: no declarado · Otras: —'
-        : 'Tobacco: not declared · Alcohol: not declared · Other: —'
+        ? 'Tabaco: no declarado · Alcohol: no declarado · Otras:, '
+        : 'Tobacco: not declared · Alcohol: not declared · Other:, '
     ),
     otherRemote: fill(
       cur.remote.otherRemote,
@@ -325,7 +325,7 @@ export function autofillAnamnesis(
             ? `Sueño desde dispositivo: ~${sleepHours} h.`
             : 'Sin registro de sueño hoy.',
         reg.samples >= 2
-          ? `Regularidad 7 d: score ${reg.score}/100 · desviación media ±${reg.avgDeviationMinutes ?? '—'} min (${reg.samples} noches).`
+          ? `Regularidad 7 d: score ${reg.score}/100 · desviación media ±${reg.avgDeviationMinutes ?? '-'} min (${reg.samples} noches).`
           : `Regularidad: insuficientes registros (${reg.samples}).`,
         sleepLog.length
           ? `Historial de sueño en app: ${sleepLog.length} entradas.`
@@ -338,7 +338,7 @@ export function autofillAnamnesis(
             ? `Device sleep: ~${sleepHours} h.`
             : 'No sleep log today.',
         reg.samples >= 2
-          ? `7-day regularity: score ${reg.score}/100 · mean deviation ±${reg.avgDeviationMinutes ?? '—'} min (${reg.samples} nights).`
+          ? `7-day regularity: score ${reg.score}/100 · mean deviation ±${reg.avgDeviationMinutes ?? '-'} min (${reg.samples} nights).`
           : `Regularity: insufficient logs (${reg.samples}).`,
         sleepLog.length ? `Sleep history in app: ${sleepLog.length} entries.` : null,
       ]);
@@ -350,7 +350,7 @@ export function autofillAnamnesis(
           ? `Exterior / GPS: ${combined.outdoorMinutes} min.`
           : null,
         combined.restingHr != null || combined.avgHeartRate != null
-          ? `FC: reposo ${combined.restingHr ?? '—'} · media ${combined.avgHeartRate ?? '—'} bpm.`
+          ? `FC: reposo ${combined.restingHr ?? '-'} · media ${combined.avgHeartRate ?? '-'} bpm.`
           : null,
         combined.hrv != null ? `HRV: ${combined.hrv}.` : null,
         sports.length
@@ -363,7 +363,7 @@ export function autofillAnamnesis(
           ? `Outdoor / GPS: ${combined.outdoorMinutes} min.`
           : null,
         combined.restingHr != null || combined.avgHeartRate != null
-          ? `HR: resting ${combined.restingHr ?? '—'} · avg ${combined.avgHeartRate ?? '—'} bpm.`
+          ? `HR: resting ${combined.restingHr ?? '-'} · avg ${combined.avgHeartRate ?? '-'} bpm.`
           : null,
         combined.hrv != null ? `HRV: ${combined.hrv}.` : null,
         sports.length
@@ -375,13 +375,13 @@ export function autofillAnamnesis(
     ? joinNonEmpty([
         `Hidratación: ${hydration.glasses}/${hydration.goal} vasos.`,
         nutrition.meals?.length
-          ? `Comidas hoy: ${nutrition.meals.length} · calidad (enteras/mixtas/procesadas): ${mealQ.whole}/${mealQ.mixed}/${mealQ.processed} · ~${kcalEst || '—'} kcal est.`
+          ? `Comidas hoy: ${nutrition.meals.length} · calidad (enteras/mixtas/procesadas): ${mealQ.whole}/${mealQ.mixed}/${mealQ.processed} · ~${kcalEst || '-'} kcal est.`
           : 'Sin comidas registradas hoy.',
       ])
     : joinNonEmpty([
         `Hydration: ${hydration.glasses}/${hydration.goal} glasses.`,
         nutrition.meals?.length
-          ? `Meals today: ${nutrition.meals.length} · quality (whole/mixed/processed): ${mealQ.whole}/${mealQ.mixed}/${mealQ.processed} · ~${kcalEst || '—'} kcal est.`
+          ? `Meals today: ${nutrition.meals.length} · quality (whole/mixed/processed): ${mealQ.whole}/${mealQ.mixed}/${mealQ.processed} · ~${kcalEst || '-'} kcal est.`
           : 'No meals logged today.',
       ]);
 
@@ -397,16 +397,16 @@ export function autofillAnamnesis(
   const vitalsSnapshot = es
     ? joinNonEmpty([
         `Fecha snapshot: ${new Date().toLocaleString('es')}.`,
-        `Identidad: ${profile.name || '—'} · ${age != null ? `${age} años` : 'edad —'}${lifeStage ? ` (${lifeStage})` : ''} · sexo ${profile.sex || '—'} · ${[profile.city, profile.country].filter(Boolean).join(', ') || 'ubicación —'}.`,
-        `Dispositivos: pasos ${combined.steps}, activos ${combined.activeMinutes} min, sueño ${sleepHours ?? '—'} h, FC ${combined.restingHr ?? combined.avgHeartRate ?? '—'}.`,
+        `Identidad: ${profile.name || '-'} · ${age != null ? `${age} años` : 'edad, '}${lifeStage ? ` (${lifeStage})` : ''} · sexo ${profile.sex || '-'} · ${[profile.city, profile.country].filter(Boolean).join(', ') || 'ubicación, '}.`,
+        `Dispositivos: pasos ${combined.steps}, activos ${combined.activeMinutes} min, sueño ${sleepHours ?? '-'} h, FC ${combined.restingHr ?? combined.avgHeartRate ?? '-'}.`,
         `Índice biomarcadores compuesto: ${biomarkers.compositeScore}/100.`,
         bmLine ? `Detalle: ${bmLine}.` : null,
         `Fuentes: ${combined.sources.phone ? 'teléfono' : ''}${combined.sources.phone && combined.sources.wearable ? ' + ' : ''}${combined.sources.wearable ? 'wearable' : !combined.sources.phone ? 'sin dispositivo' : ''}.`,
       ])
     : joinNonEmpty([
         `Snapshot date: ${new Date().toLocaleString('en')}.`,
-        `Identity: ${profile.name || '—'} · ${age != null ? `${age} y` : 'age —'}${lifeStage ? ` (${lifeStage})` : ''} · sex ${profile.sex || '—'} · ${[profile.city, profile.country].filter(Boolean).join(', ') || 'location —'}.`,
-        `Devices: steps ${combined.steps}, active ${combined.activeMinutes} min, sleep ${sleepHours ?? '—'} h, HR ${combined.restingHr ?? combined.avgHeartRate ?? '—'}.`,
+        `Identity: ${profile.name || '-'} · ${age != null ? `${age} y` : 'age, '}${lifeStage ? ` (${lifeStage})` : ''} · sex ${profile.sex || '-'} · ${[profile.city, profile.country].filter(Boolean).join(', ') || 'location, '}.`,
+        `Devices: steps ${combined.steps}, active ${combined.activeMinutes} min, sleep ${sleepHours ?? '-'} h, HR ${combined.restingHr ?? combined.avgHeartRate ?? '-'}.`,
         `Biomarker composite: ${biomarkers.compositeScore}/100.`,
         bmLine ? `Detail: ${bmLine}.` : null,
         `Sources: ${combined.sources.phone ? 'phone' : ''}${combined.sources.phone && combined.sources.wearable ? ' + ' : ''}${combined.sources.wearable ? 'wearable' : !combined.sources.phone ? 'no device' : ''}.`,
@@ -478,17 +478,17 @@ export function formatAnamnesisReadable(opts: ReadableAnamnesisOptions): string 
   const stage =
     age != null
       ? getLifeStageLabel(getLifeStage(age), lang)
-      : '—';
+      : '-';
   const r = rec.remote;
   const p = rec.proximate;
   const updated = rec.updatedAt
     ? new Date(rec.updatedAt).toLocaleString(lang === 'pt' ? 'pt-BR' : es ? 'es' : 'en')
-    : '—';
+    : '-';
 
   const L = es
     ? {
         title: 'FICHA CLÍNICA · ANAMNESIS',
-        subtitle: 'Salvazion — resumen de salud personal (no es historia clínica hospitalaria)',
+        subtitle: 'Salvazion, resumen de salud personal (no es historia clínica hospitalaria)',
         id: '1. IDENTIFICACIÓN',
         remote: '2. ANAMNESIS REMOTA',
         prox: '3. ANAMNESIS PRÓXIMA',
@@ -518,13 +518,13 @@ export function formatAnamnesisReadable(opts: ReadableAnamnesisOptions): string 
         nutr: 'Alimentación e hidratación',
         mood: 'Ánimo / estrés',
         notes: 'Notas',
-        empty: '—',
+        empty: '-',
         updated: 'Actualizado',
       }
     : {
         title: 'CLINICAL RECORD · ANAMNESIS',
         subtitle:
-          'Salvazion — personal health summary (not a hospital EHR chart)',
+          'Salvazion, personal health summary (not a hospital EHR chart)',
         id: '1. IDENTIFICATION',
         remote: '2. REMOTE ANAMNESIS (PAST HISTORY)',
         prox: '3. PROXIMATE ANAMNESIS (PRESENT)',
@@ -554,7 +554,7 @@ export function formatAnamnesisReadable(opts: ReadableAnamnesisOptions): string 
         nutr: 'Nutrition & hydration',
         mood: 'Mood / stress',
         notes: 'Notes',
-        empty: '—',
+        empty: '-',
         updated: 'Updated',
       };
 

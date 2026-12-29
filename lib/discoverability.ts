@@ -113,7 +113,7 @@ const TRAINING_DENY = [
 ];
 
 export function aiTxt(): string {
-  return `# ai.txt — AI usage preferences
+  return `# ai.txt, AI usage preferences
 # Public pages agree with robots.txt Content-Signal: ${CONTENT_SIGNAL}
 Spec-Version: 1.0
 Site-Name: Salvazion

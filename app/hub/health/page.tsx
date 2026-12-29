@@ -361,7 +361,7 @@ export default function HealthPage() {
                     : `±${regularity.avgDeviationMinutes} min · ${regularity.score}/100`}
                 </p>
               </div>
-              <p className="text-lg font-bold text-[#8FD99A]">{regularity.score || '—'}</p>
+              <p className="text-lg font-bold text-[#8FD99A]">{regularity.score || '-'}</p>
             </div>
 
             <button
@@ -520,7 +520,7 @@ export default function HealthPage() {
                 <div className="grid grid-cols-2 gap-2 text-center">
                   <div className="bg-[#040404]/60 rounded-xl py-2.5 px-1">
                     <p className="text-lg font-bold text-white">
-                      {nutrition.fastingHours != null ? `${nutrition.fastingHours}h` : '—'}
+                      {nutrition.fastingHours != null ? `${nutrition.fastingHours}h` : '-'}
                     </p>
                     <p className="text-[10px] text-[var(--sage)]/80">
                       {en ? 'Est. fast' : 'Ayuno est.'}
@@ -530,7 +530,7 @@ export default function HealthPage() {
                     <p className="text-lg font-bold text-white">
                       {nutrition.eatingWindowHours != null
                         ? `${nutrition.eatingWindowHours}h`
-                        : '—'}
+                        : '-'}
                     </p>
                     <p className="text-[10px] text-[var(--sage)]/80">
                       {en ? 'Eating window' : 'Ventana comida'}
@@ -540,7 +540,7 @@ export default function HealthPage() {
 
                 {(nutrition.firstMealTime || nutrition.lastMealTime) && (
                   <p className="text-[11px] text-[#D8E1D9]/70 text-center">
-                    {nutrition.firstMealTime || '—'} → {nutrition.lastMealTime || '—'}
+                    {nutrition.firstMealTime || '-'} → {nutrition.lastMealTime || '-'}
                     {fastingGood && (
                       <span className="ml-2 text-[#8FD99A]">
                         ✓ {en ? 'Healthy window' : 'Ventana saludable'}
@@ -635,7 +635,7 @@ export default function HealthPage() {
               </div>
               <div className="bg-[#040404]/60 rounded-xl py-2.5 px-1">
                 <p className="text-lg font-bold text-white">
-                  {nutrition.eatingWindowHours != null ? `${nutrition.eatingWindowHours}h` : '—'}
+                  {nutrition.eatingWindowHours != null ? `${nutrition.eatingWindowHours}h` : '-'}
                 </p>
                 <p className="text-[10px] text-[var(--sage)]/80">
                   {en ? 'Window' : 'Ventana'}
@@ -643,7 +643,7 @@ export default function HealthPage() {
               </div>
               <div className="bg-[#040404]/60 rounded-xl py-2.5 px-1">
                 <p className="text-lg font-bold text-[#8FD99A]">
-                  {totalEstimatedKcal(nutrition) > 0 ? totalEstimatedKcal(nutrition) : '—'}
+                  {totalEstimatedKcal(nutrition) > 0 ? totalEstimatedKcal(nutrition) : '-'}
                 </p>
                 <p className="text-[10px] text-[var(--sage)]/80">kcal est.</p>
               </div>

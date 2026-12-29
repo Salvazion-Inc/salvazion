@@ -24,7 +24,7 @@ Empowering Civic Engagement: Be part of a groundbreaking platform that amplifies
 
 Partner for Bold Entrepreneurs: We combine human creativity with the precision of AI to create custom platforms and apps that delight users and achieve unprecedented results.
 
-These four names are the wider horizon. **The Salvazion App is the unification you can use today** — Salvation, Health and Freedom in one login.
+These four names are the wider horizon. **The Salvazion App is the unification you can use today**: Salvation, Health and Freedom in one login.
 
 {% hint style="success" %}
 Do not wait for the next product. [Create your free account](https://salvazion.org/auth/signup) and [use the Platform](the-platform.md) now.

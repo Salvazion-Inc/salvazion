@@ -58,13 +58,13 @@ export const VALUE_JOURNEY_STEPS: ValueJourneyStep[] = [
     id: 'salvation',
     href: '/hub/devotional',
     icon: '✝',
-    titleEs: 'Salvation — Alma despierta',
-    titleEn: 'Salvation — Awakened soul',
-    titlePt: 'Salvation — Alma acordada',
+    titleEs: 'Salvation: Alma despierta',
+    titleEn: 'Salvation: Awakened soul',
+    titlePt: 'Salvation: Alma acordada',
     bodyEs:
       'Devocional diario personalizado, Biblia integrada (lectura, búsqueda y concordancia) y motivos de oración. La Palabra primero: no es un “mindfulness” sin cruz.',
     bodyEn:
-      'Daily personalized devotional, integrated Bible (read, search, concordance) and prayer motives. The Word first — not cross-less mindfulness.',
+      'Daily personalized devotional, integrated Bible (read, search, concordance) and prayer motives. The Word first, not cross-less mindfulness.',
     bodyPt:
       'Devocional diário personalizado, Bíblia integrada (leitura, busca e concordância) e motivos de oração. A Palavra primeiro: não é um “mindfulness” sem cruz.',
     benefitEs: 'Constancia espiritual medible · rachas · score Salvation',
@@ -78,9 +78,9 @@ export const VALUE_JOURNEY_STEPS: ValueJourneyStep[] = [
     id: 'health',
     href: '/hub/health',
     icon: '🌿',
-    titleEs: 'Health — Templo en movimiento',
-    titleEn: 'Health — Temple in motion',
-    titlePt: 'Health — Templo em movimento',
+    titleEs: 'Health: Templo en movimiento',
+    titleEn: 'Health: Temple in motion',
+    titlePt: 'Health: Templo em movimento',
     bodyEs:
       'Sol, sueño, hidratación, deporte, sensores y wearables. El cuerpo es templo: BioConservadurismo práctico, no cultos de moda.',
     bodyEn:
@@ -98,13 +98,13 @@ export const VALUE_JOURNEY_STEPS: ValueJourneyStep[] = [
     id: 'freedom',
     href: '/hub/freedom',
     icon: '🦅',
-    titleEs: 'Freedom — Mente y legado',
-    titleEn: 'Freedom — Mind and legacy',
-    titlePt: 'Freedom — Mente e legado',
+    titleEs: 'Freedom: Mente y legado',
+    titleEn: 'Freedom: Mind and legacy',
+    titlePt: 'Freedom: Mente e legado',
     bodyEs:
       'Aprende con artículos de @salvazion_ en X, conecta en la vida real y aporta a proyectos. Libertad = carácter + oficio + comunidad, no consumo pasivo.',
     bodyEn:
-      'Learn with @salvazion_ X Articles, connect in real life and contribute to projects. Freedom = character + craft + community — not passive consumption.',
+      'Learn with @salvazion_ X Articles, connect in real life and contribute to projects. Freedom = character + craft + community, not passive consumption.',
     bodyPt:
       'Aprenda com artigos de @salvazion_ no X, conecte na vida real e contribua em projetos. Liberdade = caráter + ofício + comunidade, não consumo passivo.',
     benefitEs: 'Biblioteca long-form · Comunidad · Freedom Score',
@@ -118,9 +118,9 @@ export const VALUE_JOURNEY_STEPS: ValueJourneyStep[] = [
     id: 'phalanx',
     href: '/hub/profile',
     icon: '🛡️',
-    titleEs: 'Comunidad — Green Lion Kings',
-    titleEn: 'Community — Green Lion Kings',
-    titlePt: 'Comunidade — Green Lion Kings',
+    titleEs: 'Comunidad: Green Lion Kings',
+    titleEn: 'Community: Green Lion Kings',
+    titlePt: 'Comunidade: Green Lion Kings',
     bodyEs:
       'Invita familia, hermanos en la fe, amigos y colegas. La comunidad y sus miembros son Green Lion Kings. Nadie pelea solo.',
     bodyEn:
@@ -138,15 +138,15 @@ export const VALUE_JOURNEY_STEPS: ValueJourneyStep[] = [
     id: 'lion',
     href: '/hub/coach',
     icon: '🦁',
-    titleEs: 'Salvazion AI — propósito y Score',
-    titleEn: 'Salvazion AI — purpose and Score',
-    titlePt: 'Salvazion AI — propósito e Score',
+    titleEs: 'Salvazion AI: propósito y Score',
+    titleEn: 'Salvazion AI: purpose and Score',
+    titlePt: 'Salvazion AI: propósito e Score',
     bodyEs:
-      'Te ayuda a lograr el propósito que escribiste — o a encontrarlo si aún está en blanco. Sube tu Score Global y te motiva a sacar el máximo de la Plataforma. No es un chatbot blando: es un llamado a ser Green Lion King.',
+      'Te ayuda a lograr el propósito que escribiste, o a encontrarlo si aún está en blanco. Sube tu Score Global y te motiva a sacar el máximo de la Plataforma. No es un chatbot blando: es un llamado a ser Green Lion King.',
     bodyEn:
-      'Helps you achieve the purpose you wrote — or find it if it is still blank. Raises your Global Score and pushes you to get the maximum from the Platform. Not a soft chatbot: a call to become a Green Lion King.',
+      'Helps you achieve the purpose you wrote, or find it if it is still blank. Raises your Global Score and pushes you to get the maximum from the Platform. Not a soft chatbot: a call to become a Green Lion King.',
     bodyPt:
-      'Ajuda você a cumprir o propósito que escreveu — ou a encontrá-lo se ainda estiver em branco. Sobe o Score Global e motiva você a tirar o máximo da Plataforma. Não é um chatbot mole: é um chamado a ser Green Lion King.',
+      'Ajuda você a cumprir o propósito que escreveu, ou a encontrá-lo se ainda estiver em branco. Sobe o Score Global e motiva você a tirar o máximo da Plataforma. Não é um chatbot mole: é um chamado a ser Green Lion King.',
     benefitEs: 'Propósito · Score Global · uso máximo de la Plataforma',
     benefitEn: 'Purpose · Global Score · full use of the Platform',
     benefitPt: 'Propósito · Score Global · uso máximo da Plataforma',
@@ -204,7 +204,7 @@ export const VALUE_JOURNEY_STEPS: ValueJourneyStep[] = [
     bodyEs:
       'Ya conoces la propuesta. Ahora toca vivirla: un pilar a la vez, un día a la vez, con la Comunidad y Salvazion AI a tu lado.',
     bodyEn:
-      'You know the value. Now live it: one pillar at a time, one day at a time — with the Community and Salvazion AI beside you.',
+      'You know the value. Now live it: one pillar at a time, one day at a time, with the Community and Salvazion AI beside you.',
     bodyPt:
       'Você já conhece a proposta. Agora é viver: um pilar de cada vez, um dia de cada vez, com a Comunidade e a Salvazion AI ao lado.',
     benefitEs: 'Dashboard · scores · agenda · swap $SALVAZION',

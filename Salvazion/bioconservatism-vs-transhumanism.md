@@ -14,7 +14,7 @@ While transhumanism promises utopian enhancements, bioconservatism offers a supe
 
 1. **Preservation of Human Dignity and Intrinsic Nature**
 
-Bioconservatism protects the essence of what makes us human—our biological vulnerabilities, emotions, and limitations—which foster empathy, creativity, and moral growth.
+Bioconservatism protects the essence of what makes us human, our biological vulnerabilities, emotions, and limitations, which foster empathy, creativity, and moral growth.
 
 Transhumanism risks "dehumanizing" people by treating the body as mere hardware to be optimized, potentially eroding qualities like mortality that give life meaning and urgency.
 
@@ -54,7 +54,7 @@ Long-term, transhumanist "evolutionary drift" could lead to non-human species il
 
 5. **Avoidance of Practical Risks and Unforeseen Dangers**
 
-Transhumanist goals, like strong AI or genetic modifications, carry high risks of catastrophe—e.g., uncontrolled AI development or biological errors that could doom society faster than interventions can respond.
+Transhumanist goals, like strong AI or genetic modifications, carry high risks of catastrophe, e.g., uncontrolled AI development or biological errors that could doom society faster than interventions can respond.
 
 Bioconservatism's cautionary stance prioritizes safety, recognizing that radical enhancements often fail to deliver promised benefits and instead amplify vulnerabilities.
 
@@ -66,7 +66,7 @@ In summary, bioconservatism is superior because it grounds society in biological
 
 While transhumanists envision a "better" future through transcendence, history and logic suggest such ambitions often lead to decline, making bioconservatism the wiser path for enduring human flourishing.
 
-In the Platform this is not an essay. It is how Health is built: sensors and wearables in service of the given body — never as a ladder out of it.
+In the Platform this is not an essay. It is how Health is built: sensors and wearables in service of the given body, never as a ladder out of it.
 
 {% hint style="success" %}
 **Practice it.** [The Platform](the-platform.md) · [Create your free account](https://salvazion.org/auth/signup) · [Go Premium](premium.md) for cloud wearables

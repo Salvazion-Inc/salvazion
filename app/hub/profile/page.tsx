@@ -406,13 +406,13 @@ export default function ProfilePage() {
                   <div className="settings-row-label">
                     {t('profile.purpose')}
                     <span className="settings-row-hint line-clamp-3">
-                      {profile.purpose || '—'}
+                      {profile.purpose || '-'}
                     </span>
                   </div>
                 </div>
                 <div className="settings-row">
                   <span className="settings-row-label">{t('profile.location')}</span>
-                  <span className="settings-row-value">{locationLine || '—'}</span>
+                  <span className="settings-row-value">{locationLine || '-'}</span>
                 </div>
                 <div className="settings-row">
                   <span className="settings-row-label">
@@ -432,7 +432,7 @@ export default function ProfilePage() {
                   <div className="settings-row-label">
                     {t('profile.focus')}
                     <span className="settings-row-hint">
-                      {(profile.currentFocus || []).join(', ') || '—'}
+                      {(profile.currentFocus || []).join(', ') || '-'}
                     </span>
                   </div>
                 </div>
@@ -649,10 +649,10 @@ export default function ProfilePage() {
               </p>
               <p className="text-[11px] text-[var(--sage)] mt-1 leading-relaxed">
                 {lang === 'en'
-                  ? 'MRR, ARR, paid conversion, churn — operator only.'
+                  ? 'MRR, ARR, paid conversion, churn, operator only.'
                   : lang === 'pt'
-                    ? 'MRR, ARR, conversão paga, churn — só operador.'
-                    : 'MRR, ARR, conversión a pago, churn — solo operador.'}
+                    ? 'MRR, ARR, conversão paga, churn, só operador.'
+                    : 'MRR, ARR, conversión a pago, churn, solo operador.'}
               </p>
               <p className="text-[11px] text-[var(--accent)] mt-2 font-medium">
                 {lang === 'en'

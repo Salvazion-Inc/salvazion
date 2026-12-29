@@ -234,9 +234,9 @@ function purposeMissingBody(name: string, stage: LifeStage, global: number): str
     return `Aún no hay un propósito escrito. Escríbelo en el Dashboard con ayuda de un adulto. Score Global ${global}: da un paso bueno hoy en la Plataforma.`;
   }
   if (stage === 'juventud') {
-    return `Sin propósito escrito no hay brújula. Escríbelo en el Dashboard — Salvazion AI te ayuda a encontrarlo. Score Global ${global}: un acto hoy lo sube.`;
+    return `Sin propósito escrito no hay brújula. Escríbelo en el Dashboard, Salvazion AI te ayuda a encontrarlo. Score Global ${global}: un acto hoy lo sube.`;
   }
-  return `Aún no definiste tu propósito. Es tu brújula en Salvazion: escríbelo en el Dashboard. Mientras tanto, Score Global ${global} — un acto en la Plataforma lo sube hoy.`;
+  return `Aún no definiste tu propósito. Es tu brújula en Salvazion: escríbelo en el Dashboard. Mientras tanto, Score Global ${global}, un acto en la Plataforma lo sube hoy.`;
 }
 
 function defaultBody(stage: LifeStage, pillar: Pillar, stageLabel: string): string {

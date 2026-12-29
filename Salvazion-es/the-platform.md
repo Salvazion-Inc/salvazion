@@ -11,7 +11,7 @@ description: Una sola Plataforma para Salvación, Salud y Libertad. Hábitos, sc
 
 El mundo secular te parte en pedazos: la fe en una pestaña, el cuerpo en otra, las noticias en una tercera, el dinero en una cuarta.
 
-**Salvazion te los devuelve — en una sola Plataforma.**
+**Salvazion te los devuelve en una sola Plataforma.**
 
 Salvation, Health y Freedom viven juntas: hábitos, scores, comunidad y soberanía económica en Solana. No es un meme. Es un avivamiento que se practica todos los días.
 
@@ -25,11 +25,11 @@ El **logo** es Salvazion. La **comunidad** y sus miembros son **Green Lion Kings
 
 | Pilar | La herida | El don |
 | ----- | --------- | ------ |
-| **Salvation** | La oración fue reemplazada por el ánimo. La Cruz, por el wellness. | La Palabra primero: Biblia offline, oración por prioridad, devocional y un score Salvation — no vibras sin Cruz. |
-| **Health** | El cuerpo se ignora — o se trata como una máquina a mejorar. | El cuerpo es templo: sueño, comida, sol, sensores y wearables al servicio de la persona, no en su lugar. |
-| **Freedom** | Los feeds capturan tu atención, tu comunidad y tu dinero. | Criterio, la Comunidad y soberanía económica en Solana — libros, long-form y personas, no otro scroll. |
+| **Salvation** | La oración fue reemplazada por el ánimo. La Cruz, por el wellness. | La Palabra primero: Biblia offline, oración por prioridad, devocional y un score Salvation, no vibras sin Cruz. |
+| **Health** | El cuerpo se ignora, o se trata como una máquina a mejorar. | El cuerpo es templo: sueño, comida, sol, sensores y wearables al servicio de la persona, no en su lugar. |
+| **Freedom** | Los feeds capturan tu atención, tu comunidad y tu dinero. | Criterio, la Comunidad y soberanía económica en Solana, libros, long-form y personas, no otro scroll. |
 
-**Salvazion AI** te ayuda a lograr el propósito que escribiste — o a encontrarlo si aún está en blanco. Te motiva a subir el Score Global y a sacar el máximo de la Plataforma. Firme y con esperanza. No es un chatbot blando. Es un llamado a ser Green Lion King.
+**Salvazion AI** te ayuda a lograr el propósito que escribiste, o a encontrarlo si aún está en blanco. Te motiva a subir el Score Global y a sacar el máximo de la Plataforma. Firme y con esperanza. No es un chatbot blando. Es un llamado a ser Green Lion King.
 
 ## Lo que tienes el día uno (Gratis)
 

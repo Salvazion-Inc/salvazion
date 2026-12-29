@@ -219,12 +219,12 @@ function phaseTips(phase: CyclePhase, lang: 'es' | 'en' | 'pt' = 'en'): string[]
       'Keep protein and micronutrients steady.',
     ],
     ovulatory: [
-      'Energy is often high — steward body and soul well.',
+      'Energy is often high, steward body and soul well.',
       'Hydrate if training hard.',
       'Observe fertility signs with prudence.',
     ],
     luteal: [
-      'Energy may dip — prioritize sleep and steady meals.',
+      'Energy may dip, prioritize sleep and steady meals.',
       'Ease extra caffeine/sugar if bloated or low mood.',
       'Gentle walks and prayer support balance.',
     ],

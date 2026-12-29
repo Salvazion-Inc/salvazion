@@ -378,7 +378,7 @@ export function evaluateSensorScoreHints(
     reasonSleep: canLogSleep
       ? `${((day.restDurationMin || 0) / 60).toFixed(1)} h de reposo (sensor)`
       : day.restDurationMin
-        ? `Reposo ${((day.restDurationMin || 0) / 60).toFixed(1)} h — fuera de ventana ideal`
+        ? `Reposo ${((day.restDurationMin || 0) / 60).toFixed(1)} h, fuera de ventana ideal`
         : 'Activa modo sueño y cierra al despertar',
   };
 }

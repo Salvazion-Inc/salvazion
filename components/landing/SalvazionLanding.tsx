@@ -400,7 +400,7 @@ export default function SalvazionLanding({ blog }: { blog: LandingBlogData }) {
             <div className="relative aspect-[16/9] sm:aspect-[2/1] min-h-[240px] sm:min-h-[340px] bg-[#040404]">
               <Image
                 src="/founders/family.jpg"
-                alt="Cristian Cortés y Beatriz Isler — Founders de Salvazion"
+                alt="Cristian Cortés y Beatriz Isler, Founders de Salvazion"
                 fill
                 className="object-cover object-[center_30%]"
                 sizes="(max-width: 1024px) 100vw, 960px"
@@ -687,7 +687,7 @@ const copy = {
     },
     hero: {
       tagline: 'The secular world strips spirit, mind, body and soul.',
-      tagline2: 'Salvazion gives them back — in one Platform.',
+      tagline2: 'Salvazion gives them back in one Platform.',
       ctaPrimary: 'Create free account',
       ctaLogin: 'I have an account',
     },
@@ -702,14 +702,14 @@ const copy = {
           icon: '/icons/agenda/salvation.jpg',
           accent: '#F5F7F5',
           problem: 'Prayer was replaced by mood. The Cross, by wellness.',
-          body: 'You get the Word first: offline Bible, prayer by priority, a daily devotion and a Salvation score that measures constancy — not vibes without a Cross.',
+          body: 'You get the Word first: offline Bible, prayer by priority, a daily devotion and a Salvation score that measures constancy, not vibes without a Cross.',
           inApp: 'Bible · Devotional · Prayer · Score',
         },
         {
           name: 'Health',
           icon: '/icons/agenda/health.jpg',
           accent: '#4A9EFF',
-          problem: 'The body is ignored — or treated as a machine to upgrade.',
+          problem: 'The body is ignored, or treated as a machine to upgrade.',
           body: 'The body is a temple. Sleep, food, sun and training in one Health score, with sensors and wearables serving the person, not replacing them.',
           inApp: 'Sleep · meals · movement · wearables',
         },
@@ -718,7 +718,7 @@ const copy = {
           icon: '/icons/agenda/freedom.jpg',
           accent: '#8FD99A',
           problem: 'Feeds capture your attention, your community and your money.',
-          body: 'You recover judgment, the Community and economic sovereignty on Solana — books, long-form and people, not another scroll.',
+          body: 'You recover judgment, the Community and economic sovereignty on Solana, books, long-form and people, not another scroll.',
           inApp: 'Library · Community · $SALVAZION',
         },
       ],
@@ -773,13 +773,13 @@ const copy = {
       eyebrow: 'Founders',
       title: 'An ordinary family, but with “good genes”',
       intro:
-        'Cristian Cortés and Beatriz Isler are a married couple who have worked together for 20+ years in health, education, technology and innovation startups. They complement each other and share the same values — excellence, integrity and deep respect for serving people — adapting constantly.',
+        'Cristian Cortés and Beatriz Isler are a married couple who have worked together for 20+ years in health, education, technology and innovation startups. They complement each other and share the same values, excellence, integrity and deep respect for serving people, adapting constantly.',
       cristianRole: 'CEO at Salvazion, Inc.',
       cristian:
         'Physical Therapist and kinesiologist. Master in Physical Therapy, Minor in Psychology, and diplomas in Rehabilitation, Exercise, Health and University Innovation. Sherpa and Instructor in EBELI. Former Singularity University Ambassador (Santiago) and ExO Entrepreneur LATAM. Named among Medika Life’s Fifty Most Influential Voices in Healthcare, Thinker 360’s Top 50 Global HealthTech leaders, and the Top 200 Exponentialists in Digital Health.',
       beatrizRole: 'COO at Salvazion, Inc.',
       beatriz:
-        'Physical Therapist and kinesiologist. Master in Physical Therapy, with diplomas in Rehabilitation, Exercise and Health. University professor and researcher in Human Functionality, Digital Health and Aquatic Therapy, with an international internship in Hydrotherapy. She led Chile’s “Choose Living Healthy” program; her greatest work is her family — husband and four children — while building as an entrepreneur. IDB Digital Health Champion, 2022.',
+        'Physical Therapist and kinesiologist. Master in Physical Therapy, with diplomas in Rehabilitation, Exercise and Health. University professor and researcher in Human Functionality, Digital Health and Aquatic Therapy, with an international internship in Hydrotherapy. She led Chile’s “Choose Living Healthy” program; her greatest work is her family, husband and four children, while building as an entrepreneur. IDB Digital Health Champion, 2022.',
     },
     footer: {
       copy: '© 2026 Salvazion, Inc. All rights reserved.',
@@ -800,7 +800,7 @@ const copy = {
     },
     hero: {
       tagline: 'El mundo secular te quita el espíritu, mente, cuerpo y alma.',
-      tagline2: 'Salvazion te los devuelve — en una sola Plataforma.',
+      tagline2: 'Salvazion te los devuelve en una sola Plataforma.',
       ctaPrimary: 'Crear cuenta gratis',
       ctaLogin: 'Ya tengo cuenta',
     },
@@ -815,14 +815,14 @@ const copy = {
           icon: '/icons/agenda/salvation.jpg',
           accent: '#F5F7F5',
           problem: 'La oración fue reemplazada por el ánimo. La Cruz, por el wellness.',
-          body: 'Recuperas la Palabra primero: Biblia offline, oración por prioridad, devocional diario y un score Salvation que mide constancia — no vibras sin Cruz.',
+          body: 'Recuperas la Palabra primero: Biblia offline, oración por prioridad, devocional diario y un score Salvation que mide constancia, no vibras sin Cruz.',
           inApp: 'Biblia · Devocional · Oración · Score',
         },
         {
           name: 'Health',
           icon: '/icons/agenda/health.jpg',
           accent: '#4A9EFF',
-          problem: 'El cuerpo se ignora — o se trata como una máquina que hay que mejorar.',
+          problem: 'El cuerpo se ignora, o se trata como una máquina que hay que mejorar.',
           body: 'El cuerpo es templo. Sueño, comida, sol y entrenamiento en un solo score Health, con sensores y wearables al servicio de la persona, no en su lugar.',
           inApp: 'Sueño · comidas · movimiento · wearables',
         },
@@ -831,7 +831,7 @@ const copy = {
           icon: '/icons/agenda/freedom.jpg',
           accent: '#8FD99A',
           problem: 'Los feeds capturan tu atención, tu comunidad y tu dinero.',
-          body: 'Recuperas criterio, la Comunidad y soberanía económica en Solana — libros, long-form y personas, no otro scroll.',
+          body: 'Recuperas criterio, la Comunidad y soberanía económica en Solana, libros, long-form y personas, no otro scroll.',
           inApp: 'Biblioteca · Community · $SALVAZION',
         },
       ],
@@ -886,13 +886,13 @@ const copy = {
       eyebrow: 'Fundadores',
       title: 'Una familia común, pero con “buenos genes”',
       intro:
-        'Cristian Cortés y Beatriz Isler son un matrimonio que lleva +20 años trabajando juntos en startups de salud, educación, tecnología e innovación. Se complementan y comparten los mismos valores — excelencia, integridad y respeto profundo al servicio de las personas — adaptándose constantemente.',
+        'Cristian Cortés y Beatriz Isler son un matrimonio que lleva +20 años trabajando juntos en startups de salud, educación, tecnología e innovación. Se complementan y comparten los mismos valores, excelencia, integridad y respeto profundo al servicio de las personas, adaptándose constantemente.',
       cristianRole: 'CEO de Salvazion, Inc.',
       cristian:
         'Kinesiólogo. Magíster en Terapia Física, Minor en Psicología y diplomados en Rehabilitación, Ejercicio, Salud e Innovación Universitaria. Sherpa e Instructor en EBELI. Ex embajador de Singularity University (Santiago) y ExO Entrepreneur LATAM. Reconocido entre las Fifty Most Influential Voices in Healthcare de Medika Life, Top 50 Global HealthTech de Thinker 360 y Top 200 Exponencialistas en Salud Digital.',
       beatrizRole: 'COO de Salvazion, Inc.',
       beatriz:
-        'Kinesióloga. Magíster en Terapia Física y diplomados en Rehabilitación, Ejercicio y Salud. Docente e investigadora en Funcionalidad Humana, Salud Digital y Terapia Acuática, con pasantía internacional en Hidroterapia. Lideró “Elige Vivir Sano” del Ministerio de Salud; su mayor obra es su familia — esposo y cuatro hijos — mientras emprende. En 2022 el BID la nombró Campeona en Salud Digital.',
+        'Kinesióloga. Magíster en Terapia Física y diplomados en Rehabilitación, Ejercicio y Salud. Docente e investigadora en Funcionalidad Humana, Salud Digital y Terapia Acuática, con pasantía internacional en Hidroterapia. Lideró “Elige Vivir Sano” del Ministerio de Salud; su mayor obra es su familia, esposo y cuatro hijos, mientras emprende. En 2022 el BID la nombró Campeona en Salud Digital.',
     },
     footer: {
       copy: '© 2026 Salvazion, Inc. Todos los derechos reservados.',
@@ -913,7 +913,7 @@ const copy = {
     },
     hero: {
       tagline: 'O mundo secular tira espírito, mente, corpo e alma.',
-      tagline2: 'A Salvazion os devolve — em uma só Plataforma.',
+      tagline2: 'A Salvazion os devolve em uma só Plataforma.',
       ctaPrimary: 'Criar conta grátis',
       ctaLogin: 'Já tenho conta',
     },
@@ -928,14 +928,14 @@ const copy = {
           icon: '/icons/agenda/salvation.jpg',
           accent: '#F5F7F5',
           problem: 'A oração foi trocada pelo humor. A Cruz, pelo wellness.',
-          body: 'Você volta à Palavra primeiro: Bíblia offline, oração por prioridade, devocional diário e um score Salvation que mede constância — não vibrações sem Cruz.',
+          body: 'Você volta à Palavra primeiro: Bíblia offline, oração por prioridade, devocional diário e um score Salvation que mede constância, não vibrações sem Cruz.',
           inApp: 'Bíblia · Devocional · Oração · Score',
         },
         {
           name: 'Health',
           icon: '/icons/agenda/health.jpg',
           accent: '#4A9EFF',
-          problem: 'O corpo é ignorado — ou tratado como uma máquina a ser melhorada.',
+          problem: 'O corpo é ignorado, ou tratado como uma máquina a ser melhorada.',
           body: 'O corpo é templo. Sono, comida, sol e treino em um só score Health, com sensores e wearables a serviço da pessoa, não no lugar dela.',
           inApp: 'Sono · refeições · movimento · wearables',
         },
@@ -944,7 +944,7 @@ const copy = {
           icon: '/icons/agenda/freedom.jpg',
           accent: '#8FD99A',
           problem: 'Os feeds capturam sua atenção, sua comunidade e seu dinheiro.',
-          body: 'Você recupera critério, a Comunidade e soberania econômica na Solana — livros, long-form e pessoas, não mais um scroll.',
+          body: 'Você recupera critério, a Comunidade e soberania econômica na Solana, livros, long-form e pessoas, não mais um scroll.',
           inApp: 'Biblioteca · Community · $SALVAZION',
         },
       ],
@@ -999,13 +999,13 @@ const copy = {
       eyebrow: 'Fundadores',
       title: 'Uma família comum, mas com “bons genes”',
       intro:
-        'Cristian Cortés e Beatriz Isler são um casal que trabalha junto há mais de 20 anos em startups de saúde, educação, tecnologia e inovação. Complementam-se e compartilham os mesmos valores — excelência, integridade e respeito profundo ao serviço das pessoas — adaptando-se constantemente.',
+        'Cristian Cortés e Beatriz Isler são um casal que trabalha junto há mais de 20 anos em startups de saúde, educação, tecnologia e inovação. Complementam-se e compartilham os mesmos valores, excelência, integridade e respeito profundo ao serviço das pessoas, adaptando-se constantemente.',
       cristianRole: 'CEO da Salvazion, Inc.',
       cristian:
         'Fisioterapeuta e cinesiologista. Mestre em Terapia Física, Minor em Psicologia e diplomados em Reabilitação, Exercício, Saúde e Inovação Universitária. Sherpa e Instrutor em EBELI. Ex-embaixador da Singularity University (Santiago) e ExO Entrepreneur LATAM. Reconhecido entre as Fifty Most Influential Voices in Healthcare da Medika Life, Top 50 Global HealthTech da Thinker 360 e Top 200 Exponentialists in Digital Health.',
       beatrizRole: 'COO da Salvazion, Inc.',
       beatriz:
-        'Fisioterapeuta e cinesiologista. Mestre em Terapia Física, com diplomados em Reabilitação, Exercício e Saúde. Docente e pesquisadora em Funcionalidade Humana, Saúde Digital e Terapia Aquática, com estágio internacional em Hidroterapia. Liderou o “Elige Vivir Sano” do Ministério da Saúde; sua maior obra é a família — marido e quatro filhos — enquanto empreende. Em 2022 o BID nomeou-a Campeã em Saúde Digital.',
+        'Fisioterapeuta e cinesiologista. Mestre em Terapia Física, com diplomados em Reabilitação, Exercício e Saúde. Docente e pesquisadora em Funcionalidade Humana, Saúde Digital e Terapia Aquática, com estágio internacional em Hidroterapia. Liderou o “Elige Vivir Sano” do Ministério da Saúde; sua maior obra é a família, marido e quatro filhos, enquanto empreende. Em 2022 o BID nomeou-a Campeã em Saúde Digital.',
     },
     footer: {
       copy: '© 2026 Salvazion, Inc. Todos os direitos reservados.',

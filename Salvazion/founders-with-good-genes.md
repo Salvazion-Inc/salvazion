@@ -8,7 +8,7 @@ coverY: 73.63437057594211
 
 An ordinary family, but with “good genes”
 
-Cristian Cortés and Beatriz Isler are a married couple who have worked together for 20+ years in health, education, technology and innovation startups. They complement each other and share the same values — excellence, integrity and deep respect for serving people — adapting constantly.
+Cristian Cortés and Beatriz Isler are a married couple who have worked together for 20+ years in health, education, technology and innovation startups. They complement each other and share the same values, excellence, integrity and deep respect for serving people, adapting constantly.
 
 * Cristian Cortes
 
@@ -16,7 +16,7 @@ CEO at Salvazion, Inc. Physical Therapist and kinesiologist. Master in Physical 
 
 * Beatriz Isler
 
-COO at Salvazion, Inc. Physical Therapist and kinesiologist. Master in Physical Therapy, with diplomas in Rehabilitation, Exercise and Health. University professor and researcher in Human Functionality, Digital Health and Aquatic Therapy, with an international internship in Hydrotherapy. She led Chile’s “Choose Living Healthy” program; her greatest work is her family — husband and four children — while building as an entrepreneur. IDB Digital Health Champion, 2022.
+COO at Salvazion, Inc. Physical Therapist and kinesiologist. Master in Physical Therapy, with diplomas in Rehabilitation, Exercise and Health. University professor and researcher in Human Functionality, Digital Health and Aquatic Therapy, with an international internship in Hydrotherapy. She led Chile’s “Choose Living Healthy” program; her greatest work is her family, husband and four children, while building as an entrepreneur. IDB Digital Health Champion, 2022.
 
 The family built the Platform they live. You do not need their résumé. You need their Purpose in your own house.
 

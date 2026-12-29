@@ -25,12 +25,12 @@ function money(n: number, currency = 'USD'): string {
 }
 
 function num(n: number | null | undefined): string {
-  if (n == null || !Number.isFinite(n)) return '—';
+  if (n == null || !Number.isFinite(n)) return '-';
   return new Intl.NumberFormat().format(n);
 }
 
 function pctLabel(n: number | null | undefined): string {
-  if (n == null) return '—';
+  if (n == null) return '-';
   return `${n}%`;
 }
 
@@ -443,7 +443,7 @@ export default function BusinessDashboardPage() {
               sub={
                 x.latencyMs != null
                   ? `${x.latencyMs}ms${x.verified ? (es ? ' · verificado' : ' · verified') : ''}`
-                  : x.error || '—'
+                  : x.error || '-'
               }
             />
           </div>
@@ -484,7 +484,7 @@ export default function BusinessDashboardPage() {
             />
             <KpiCard
               label="LTV"
-              value={k.ltv != null ? money(k.ltv, k.currency) : '—'}
+              value={k.ltv != null ? money(k.ltv, k.currency) : '-'}
               sub={
                 es
                   ? 'ARPU ÷ churn mens. (aprox.)'
@@ -586,7 +586,7 @@ export default function BusinessDashboardPage() {
             </span>
             <span className="text-[var(--sage)]"> · {k.sources.stripeKeyKind}</span>
             {k.sources.stripeError ? (
-              <span className="text-[var(--sage)]"> — {k.sources.stripeError}</span>
+              <span className="text-[var(--sage)]">, {k.sources.stripeError}</span>
             ) : null}
           </p>
           <p className="text-[11px] text-[var(--off-white)]/85 leading-relaxed">
@@ -596,7 +596,7 @@ export default function BusinessDashboardPage() {
               Supabase {k.sources.supabase ? '✓' : '✗'}
             </span>
             {k.sources.supabaseError ? (
-              <span className="text-[var(--sage)]"> — {k.sources.supabaseError}</span>
+              <span className="text-[var(--sage)]">, {k.sources.supabaseError}</span>
             ) : null}
           </p>
           <p className="text-[11px] text-[var(--off-white)]/85 leading-relaxed">
@@ -605,7 +605,7 @@ export default function BusinessDashboardPage() {
             </span>
             <span className="text-[var(--sage)]"> · {x.source}</span>
             {k.sources.xError ? (
-              <span className="text-[var(--sage)]"> — {k.sources.xError}</span>
+              <span className="text-[var(--sage)]">, {k.sources.xError}</span>
             ) : null}
           </p>
           <p className="text-[10px] text-[var(--sage)]/65 leading-relaxed pt-1">

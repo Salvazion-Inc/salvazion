@@ -275,7 +275,7 @@ export default function MealPhotoPanel({ lang = 'en', onApplied }: Props) {
                   {result.model ? ` · ${result.model}` : ''}
                 </p>
                 <p className="text-2xl font-bold tabular-nums text-white mt-0.5">
-                  {a.estimatedKcal != null ? a.estimatedKcal : '—'}
+                  {a.estimatedKcal != null ? a.estimatedKcal : '-'}
                   <span className="text-sm font-semibold opacity-70 ml-1">
                     kcal
                   </span>
@@ -301,7 +301,7 @@ export default function MealPhotoPanel({ lang = 'en', onApplied }: Props) {
                 >
                   <p className="text-[9px] text-[var(--sage)]">{m.k}</p>
                   <p className="text-xs font-bold tabular-nums text-white">
-                    {m.v != null ? `${m.v}g` : '—'}
+                    {m.v != null ? `${m.v}g` : '-'}
                   </p>
                 </div>
               ))}

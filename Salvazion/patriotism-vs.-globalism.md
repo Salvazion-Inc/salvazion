@@ -6,7 +6,7 @@ coverY: 0
 
 # Patriotism vs. Globalism
 
-[Patriotism](https://x.com/salvazion_/status/1802075118102868393)—defined as love, pride, and loyalty to one's nation, prioritizing its interests, culture, and [sovereignty](https://x.com/salvazion_/status/1810801066990260693)—stands in contrast to [globalism](https://x.com/salvazion_/status/1802072149852598564), which emphasizes international interconnectedness, open borders, supranational governance, and collective progress often at the expense of national autonomy.
+[Patriotism](https://x.com/salvazion_/status/1802075118102868393), defined as love, pride, and loyalty to one's nation, prioritizing its interests, culture, and [sovereignty](https://x.com/salvazion_/status/1810801066990260693), stands in contrast to [globalism](https://x.com/salvazion_/status/1802072149852598564), which emphasizes international interconnectedness, open borders, supranational governance, and collective progress often at the expense of national autonomy.
 
 While globalism promises unity and efficiency, it frequently undermines the unique strengths of nations, leading to cultural erosion, economic dependency, and loss of self-determination. Patriotism, on the other hand, fosters resilience, identity, and accountability. Below are key reasons why patriotism surpasses globalism, substantiated by historical, ethical, and practical arguments.
 
@@ -22,7 +22,7 @@ Historical examples, like the U.S. under [Trump](https://x.com/salvazion_/status
 
 2. **Protection of Cultural Identity and Diversity**
 
-True global diversity thrives when nations maintain distinct cultures, languages, and [traditions](https://x.com/salvazion_/status/1818036613710234025)—patriotism safeguards this against globalism's homogenizing "melting pot" that blends everything into uniformity.
+True global diversity thrives when nations maintain distinct cultures, languages, and [traditions](https://x.com/salvazion_/status/1818036613710234025), patriotism safeguards this against globalism's homogenizing "melting pot" that blends everything into uniformity.
 
 Globalism often imposes cosmopolitan values, alienating citizens who value their heritage, leading to cultural clashes and loss of national pride.
 

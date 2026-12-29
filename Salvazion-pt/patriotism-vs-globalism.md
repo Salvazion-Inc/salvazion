@@ -12,11 +12,11 @@ O [patriotismo](https://x.com/salvazion_/status/1802075118102868393) é amor, or
 
 Por que o patriotismo é superior:
 
-1. **Soberania e autossuficiência** — fronteiras, leis e recursos nas mãos da nação, não de elites não eleitas.
-2. **Identidade cultural** — a diversidade real vive quando as nações conservam o seu caráter.
-3. **Coesão e responsabilidade moral** — lealdade e sacrifício pelos de casa.
-4. **Segurança** — fronteiras que não são caridade suicida.
-5. **Economia e ética** — o globalismo divide por classes transfronteiriças e favorece as elites.
+1. **Soberania e autossuficiência**: fronteiras, leis e recursos nas mãos da nação, não de elites não eleitas.
+2. **Identidade cultural**: a diversidade real vive quando as nações conservam o seu caráter.
+3. **Coesão e responsabilidade moral**: lealdade e sacrifício pelos de casa.
+4. **Segurança**: fronteiras que não são caridade suicida.
+5. **Economia e ética**: o globalismo divide por classes transfronteiriças e favorece as elites.
 
 Uma vida patriótica ainda precisa de uma regra diária: oração, saúde, formação, a Comunidade e dinheiro que não seja do regime que você resiste.
 

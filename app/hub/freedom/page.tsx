@@ -170,8 +170,8 @@ function FreedomPageInner() {
               </p>
               <p className="text-[12px] text-[var(--sage)] leading-relaxed">
                 {profile?.language === 'en'
-                  ? 'Real contribution shows when you mark Work or Contribute on the daily agenda — not with empty point buttons.'
-                  : 'Tu aporte real se refleja al marcar Trabajo o Aportar en la agenda diaria — no con botones de puntos vacíos.'}
+                  ? 'Real contribution shows when you mark Work or Contribute on the daily agenda, not with empty point buttons.'
+                  : 'Tu aporte real se refleja al marcar Trabajo o Aportar en la agenda diaria, no con botones de puntos vacíos.'}
               </p>
               <div className="flex flex-wrap gap-2">
                 <Link href="/hub/dashboard" className="btn-sm">

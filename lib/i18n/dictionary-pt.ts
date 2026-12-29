@@ -302,12 +302,12 @@ export const dictionaryPt = {
     purposePlaceholder:
       'Para que você está neste mundo? Que legado quer deixar em fé, família, saúde e liberdade?',
     purposeEmpty:
-      'Você ainda não definiu seu propósito. Toque aqui para escrevê-lo — é a sua bússola na Salvazion.',
+      'Você ainda não definiu seu propósito. Toque aqui para escrevê-lo, é a sua bússola na Salvazion.',
     purposeRequired: 'Escreva seu propósito (não pode ficar vazio).',
     purposeTooLong: 'Máximo de 500 caracteres.',
     purposeSaveError: 'Não foi possível salvar. Tente de novo.',
     pillars: 'Seus três pilares',
-    pillarsHint: 'Salvation · Health · Freedom — toque um pilar para entrar',
+    pillarsHint: 'Salvation · Health · Freedom: toque um pilar para entrar',
     coachCta: 'Falar com a Salvazion AI',
     coachVoice: 'Agente de voz',
     swapTitle: 'Swap Jupiter · $SALVAZION',
@@ -446,8 +446,8 @@ export const dictionaryPt = {
     sessionSaved: 'Sessão salva nos indicadores de hoje',
     restStarted: 'Modo repouso ativo. Ao acordar, toque de novo.',
     restEnded: 'Repouso encerrado. Sono sincronizado se aplicável.',
-    outdoorRunning: 'GPS ativo — caminhe ou corra com o telefone',
-    activityRunning: 'Acelerômetro ativo — mova-se com intensidade',
+    outdoorRunning: 'GPS ativo, caminhe ou corra com o telefone',
+    activityRunning: 'Acelerômetro ativo, mova-se com intensidade',
     stepsRunning: 'Contando passos com o acelerômetro',
     motionGranted: 'Permissão de movimento concedida',
     motionDenied: 'Movimento negado. Ative em Ajustes do sistema.',
@@ -559,14 +559,14 @@ export const dictionaryPt = {
     plan: 'Plano',
     renews: 'Renova',
     ends: 'Termina',
-    ctaMonthly: 'Passar para Premium — $49/mês',
+    ctaMonthly: 'Passar para Premium: $49/mês',
     ctaAnnual: 'Ou $468/ano',
-    upgradeCta: 'Passar para Premium — $49/mês',
+    upgradeCta: 'Passar para Premium: $49/mês',
     trustLine: 'Pagamento seguro com Stripe (Salvazion, Inc.). Cancele quando quiser.',
     manage: 'Gerenciar assinatura',
     redirecting: 'Redirecionando para o Stripe…',
     seePlans: 'Ver planos Premium',
-    upgrade: 'Passar para Premium — $49/mês',
+    upgrade: 'Passar para Premium: $49/mês',
     gateTitle: 'Função Premium',
     gateBody:
       'Esta ferramenta faz parte do Salvazion Premium: IA ilimitada, wearables na nuvem e ferramentas avançadas.',
@@ -579,7 +579,7 @@ export const dictionaryPt = {
     goToApp: 'Ir para a Plataforma',
     cancelTitle: 'Checkout cancelado',
     cancelBody:
-      'Nada foi cobrado. Quando quiser, Passar para Premium — $49/mês abre o Stripe de novo.',
+      'Nada foi cobrado. Quando quiser, Passar para Premium: $49/mês abre o Stripe de novo.',
     checking: 'Verificando assinatura…',
     error: 'Não foi possível iniciar o pagamento. Revise a configuração do Stripe.',
     pageEyebrow: 'Planos',
@@ -605,9 +605,9 @@ export const dictionaryPt = {
     usedDay: '{used} / {limit} hoje',
     usedWeek: '{used} / {limit} esta semana',
     exhausted: 'Cota Free de IA esgotada',
-    exhaustedBody: 'Passe para Premium — $49/mês para IA ilimitada.',
+    exhaustedBody: 'Passe para Premium: $49/mês para IA ilimitada.',
     exhaustedHolderBody:
-      'Você chegou à cota Free. Premium — $49/mês para IA ilimitada.',
+      'Você chegou à cota Free. Premium: $49/mês para IA ilimitada.',
     holderActive: 'Wallet $SALVAZION verificada',
     holderHint: 'Verifique sua wallet $SALVAZION. Tê-la não muda a cota Free de IA.',
     holderHintShort: 'Verificar wallet',
@@ -666,7 +666,7 @@ export const dictionaryPt = {
     detectable: 'Disponível para conectar',
     noneFound: 'Nenhuma wallet encontrada neste dispositivo.',
     modalFooter:
-      'Não custodiamos suas chaves. Jupiter Mobile, Phantom, Solflare e outras wallets da Solana aparecem aqui — a mesma lista na home e na Plataforma.',
+      'Não custodiamos suas chaves. Jupiter Mobile, Phantom, Solflare e outras wallets da Solana aparecem aqui, a mesma lista na home e na Plataforma.',
     amountLabel: 'Quantidade de $SALVAZION',
     amountHint: 'Saldo on-chain de $SALVAZION',
     saveAmount: 'Salvar',
@@ -762,7 +762,7 @@ export const dictionaryPt = {
     emptyScore:
       'O score se preenche ao completar agenda, Bíblia ou Health. Um gesto basta para começar.',
     emptyBody:
-      'Ainda sem dados do corpo. Conecte um relógio ou use sensores em Health — ou marque exercício e sono na agenda.',
+      'Ainda sem dados do corpo. Conecte um relógio ou use sensores em Health, ou marque exercício e sono na agenda.',
     emptyAgendaCta: 'Ir à agenda',
     emptyCalendarCta: 'Calendário',
     emptyBibleCta: 'Abrir Bíblia',
@@ -1028,7 +1028,7 @@ export const dictionaryPt = {
     focusLiderazgo: 'Liderança',
     focusPerseverancia: 'Perseverança',
     phalanxTitle: 'Comunidade',
-    phalanxSub: 'A Comunidade — Green Lion Kings. Convide família e amigos dentro da Salvazion.',
+    phalanxSub: 'A Comunidade, Green Lion Kings. Convide família e amigos dentro da Salvazion.',
     phalanxDeferred:
       'Convide família e amigos quando quiser em Freedom → Conectar. Não precisa ser agora.',
     invite: 'Convidar',
@@ -1068,7 +1068,7 @@ export const dictionaryPt = {
     lionVirtue: 'Virtude',
     lionVirtueBody: 'Constância · Excelência',
     lionPitch:
-      'Eu ajudo você a cumprir o seu propósito — ou a encontrá-lo. Subimos o Score Global e tiramos o máximo da Plataforma.',
+      'Eu ajudo você a cumprir o seu propósito, ou a encontrá-lo. Subimos o Score Global e tiramos o máximo da Plataforma.',
     lionPitchShort:
       'A Salvazion AI ajuda você a viver o seu propósito, subir o Score Global e usar a Plataforma no máximo. Você é Green Lion King.',
     lionPrivacy: 'Seu perfil sincroniza de forma segura. Soberania e disciplina primeiro.',
@@ -1077,7 +1077,7 @@ export const dictionaryPt = {
     starting: 'Entrando…',
     saveError:
       'Não foi possível sincronizar. Suas respostas ficaram neste dispositivo; tente de novo se o dashboard não abrir.',
-    shareTitle: 'Junte-se à Comunidade — Salvazion',
+    shareTitle: 'Junte-se à Comunidade, Salvazion',
     shareBody:
       'Junte-se à Comunidade na Salvazion!\n\nA Comunidade e seus membros são Green Lion Kings. Estou construindo Salvation, Health e Freedom. Quero você no meu círculo ({relation}).\n\nEntre na plataforma e cresçamos juntos em fé, família e virtude.\n\nhttps://salvazion.org\n\n#Salvazion #GreenLionKings',
   },

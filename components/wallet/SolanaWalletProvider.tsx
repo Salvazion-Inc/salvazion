@@ -38,7 +38,7 @@ function SolanaWalletProviderWithJupiter({ children }: { children: ReactNode }) 
     appKitOptions: {
       metadata: {
         name: 'Salvazion',
-        description: 'Salvation · Health · Freedom — $SALVAZION on Solana',
+        description: 'Salvation · Health · Freedom, $SALVAZION on Solana',
         url: appUrl,
         icons: [`${appUrl}/icon-192.png`, `${appUrl}/logo-icon.png`],
       },

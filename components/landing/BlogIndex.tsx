@@ -12,7 +12,7 @@ export default function BlogIndex({ lang = 'en' }: { lang?: 'en' | 'es' | 'pt' }
         return (
           <li key={`index-${a.id}`}>
             <a href={a.url} rel="noopener noreferrer">
-              {loc.title} — {a.pillar}
+              {loc.title}: {a.pillar}
             </a>
           </li>
         );

@@ -228,19 +228,19 @@ export default function DevotionalPage() {
             <div className="grid grid-cols-2 gap-3 text-sm">
               <div>
                 <p className="text-[11px] text-[var(--sage)]/80">{tx('Name', 'Nombre', 'Nome')}</p>
-                <p className="text-white">{profile.name || '—'}</p>
+                <p className="text-white">{profile.name || '-'}</p>
               </div>
               <div>
                 <p className="text-[11px] text-[var(--sage)]/80">{tx('Purpose', 'Propósito', 'Propósito')}</p>
-                <p className="text-white line-clamp-2">{profile.purpose || '—'}</p>
+                <p className="text-white line-clamp-2">{profile.purpose || '-'}</p>
               </div>
               <div>
                 <p className="text-[11px] text-[var(--sage)]/80">{tx('Maturity', 'Madurez', 'Maturidade')}</p>
-                <p className="text-white">{profile.spiritualMaturity || '—'}</p>
+                <p className="text-white">{profile.spiritualMaturity || '-'}</p>
               </div>
               <div>
                 <p className="text-[11px] text-[var(--sage)]/80">{tx('Family', 'Familia', 'Família')}</p>
-                <p className="text-white">{profile.familyStatus || '—'}</p>
+                <p className="text-white">{profile.familyStatus || '-'}</p>
               </div>
             </div>
             {(profile.currentFocus?.length ?? 0) > 0 && (

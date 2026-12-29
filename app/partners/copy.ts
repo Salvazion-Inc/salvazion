@@ -3,11 +3,11 @@ export const PARTNER_COPY = {
   en: {
     kicker: 'For churches & pastors',
     title: 'Your people are under pressure. Let’s carry it together.',
-    lead: 'Salvazion gives your congregation daily tools for faith, health and freedom — built on biblical truth, free to start, and alongside the ministry you already lead.',
+    lead: 'Salvazion gives your congregation daily tools for faith, health and freedom, built on biblical truth, free to start, and alongside the ministry you already lead.',
     benefits: [
       'Daily devotional, Bible and prayer tools your members can use between Sundays',
       'Practical health and food guidance for families',
-      'A free partner account for your church — no exclusivity, no cost to join',
+      'A free partner account for your church, no exclusivity, no cost to join',
     ],
     formTitle: 'Become a partner in under 5 minutes',
     name: 'Your name', email: 'Email', church: 'Church or ministry', city: 'City / State',
@@ -49,11 +49,11 @@ export const PARTNER_COPY = {
   pt: {
     kicker: 'Para igrejas e pastores',
     title: 'Seu povo está sob pressão. Vamos carregar isso juntos.',
-    lead: 'A Salvazion oferece à sua congregação ferramentas diárias de fé, saúde e liberdade — baseadas na verdade bíblica, grátis para começar e ao lado do ministério que você já lidera.',
+    lead: 'A Salvazion oferece à sua congregação ferramentas diárias de fé, saúde e liberdade, baseadas na verdade bíblica, grátis para começar e ao lado do ministério que você já lidera.',
     benefits: [
       'Devocional diário, Bíblia e oração para seus membros entre os domingos',
       'Orientação prática de saúde e alimentação para as famílias',
-      'Conta de parceiro gratuita para sua igreja — sem exclusividade e sem custo',
+      'Conta de parceiro gratuita para sua igreja, sem exclusividade e sem custo',
     ],
     formTitle: 'Seja parceiro em menos de 5 minutos',
     name: 'Seu nome', email: 'E-mail', church: 'Igreja ou ministério', city: 'Cidade / Estado',

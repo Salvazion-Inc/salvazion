@@ -14,9 +14,9 @@ const NEXT_AFTER_LOGIN = '/hub/premium/success';
 
 const COPY = {
   title: {
-    en: 'Payment received — welcome to Premium',
-    es: 'Pago recibido — bienvenido a Premium',
-    pt: 'Pagamento recebido — bem-vindo ao Premium',
+    en: 'Payment received, welcome to Premium',
+    es: 'Pago recibido, bienvenido a Premium',
+    pt: 'Pagamento recebido, bem-vindo ao Premium',
   },
   body: {
     en: 'Your Salvazion account uses the email you paid with. Open it with one tap:',

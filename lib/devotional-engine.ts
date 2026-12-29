@@ -106,7 +106,7 @@ export function generateDevotional(
 
 export function buildLLMSystemPrompt(language: Language): string {
   if (language === 'en') {
-    return `You are the Devotional Engine of Salvazion — powered by Salvazion AI for Western Christian Civilization.
+    return `You are the Devotional Engine of Salvazion, powered by Salvazion AI for Western Christian Civilization.
 
 MISSION:
 - Produce a deep, biblical, personalized daily devotional.
@@ -123,7 +123,7 @@ OUTPUT:
 - Respond ONLY with valid JSON (no markdown fences). Match the schema the user provides.`;
   }
 
-  return `Eres el Motor de Devocionales de Salvazion — impulsado por Salvazion AI para la Civilización Cristiana Occidental.
+  return `Eres el Motor de Devocionales de Salvazion, impulsado por Salvazion AI para la Civilización Cristiana Occidental.
 
 MISIÓN:
 - Generar un devocional diario profundo, bíblico y personalizado.
@@ -165,22 +165,22 @@ USER PROFILE:
 - Spiritual maturity: ${profile.spiritualMaturity}
 - Family status: ${profile.familyStatus}
 - Life purpose: ${profile.purpose || 'not specified'}
-- City / country: ${profile.city || '—'} / ${profile.country || '—'}
+- City / country: ${profile.city || '-'} / ${profile.country || '-'}
 - Current focus: ${(profile.currentFocus || []).join(', ') || 'faith, family'}
 - Struggles: ${(profile.struggles || []).join(', ') || 'none specified'}
 - Preferred Bible: ${bible}
 
 REQUIRED STRUCTURE (richer / longer than a short card):
-1. title — powerful, short (max ~10 words)
-2. virtue — one classical Christian virtue for the day
-3. scripture — main verse { reference, text, version: "KJV" } exact reference
-4. secondaryScripture — supporting verse { reference, text, version: "KJV" }
-5. reflection — 280–420 words, direct address by name; weave faith + virtue + Western Christian culture + BioConservatism as it fits their life; never contradict Scripture
-6. prayer — 90–140 words, first person or pastoral "we/I"
-7. action — one concrete, doable action TODAY (spiritual + preferably one embodied/family act)
-8. closing — 2–3 sentence charge/blessing
-9. tags — 4–8 lowercase tags from: fe, familia, proposito, salud, libertad, oracion, liderazgo, perseverancia, virtud, bioconservadurismo, cultura
-10. points — integer 20–28
+1. title, powerful, short (max ~10 words)
+2. virtue, one classical Christian virtue for the day
+3. scripture, main verse { reference, text, version: "KJV" } exact reference
+4. secondaryScripture, supporting verse { reference, text, version: "KJV" }
+5. reflection, 280–420 words, direct address by name; weave faith + virtue + Western Christian culture + BioConservatism as it fits their life; never contradict Scripture
+6. prayer, 90–140 words, first person or pastoral "we/I"
+7. action, one concrete, doable action TODAY (spiritual + preferably one embodied/family act)
+8. closing, 2–3 sentence charge/blessing
+9. tags, 4–8 lowercase tags from: fe, familia, proposito, salud, libertad, oracion, liderazgo, perseverancia, virtud, bioconservadurismo, cultura
+10. points, integer 20–28
 
 JSON SCHEMA ONLY:
 {
@@ -209,22 +209,22 @@ PERFIL DO USUÁRIO:
 - Maturidade espiritual: ${profile.spiritualMaturity}
 - Situação familiar: ${profile.familyStatus}
 - Propósito de vida: ${profile.purpose || 'não especificado'}
-- Cidade / país: ${profile.city || '—'} / ${profile.country || '—'}
+- Cidade / país: ${profile.city || '-'} / ${profile.country || '-'}
 - Foco atual: ${(profile.currentFocus || []).join(', ') || 'fé, família'}
 - Lutas: ${(profile.struggles || []).join(', ') || 'nenhuma especificada'}
 - Bíblia preferida: ${bible}
 
 ESTRUTURA OBRIGATÓRIA (mais longa e formativa):
-1. title — potente e curto (máx. ~10 palavras)
-2. virtue — uma virtude cristã clássica do dia
-3. scripture — versículo principal { reference, text, version: "ARC" } referência exata
-4. secondaryScripture — versículo de apoio { reference, text, version: "ARC" }
-5. reflection — 280–420 palavras; fale de você/nome; una fé + virtude + Cultura Cristã Ocidental + BioConservadorismo segundo a vida dele; nunca contradiga a Escritura
-6. prayer — 90–140 palavras
-7. action — uma ação concreta HOJE (espiritual + de preferência um ato corporal/familiar)
-8. closing — 2–3 frases de consignação/bênção
-9. tags — 4–8 tags em minúsculas de: fe, familia, proposito, salud, libertad, oracion, liderazgo, perseverancia, virtud, bioconservadurismo, cultura
-10. points — inteiro 20–28
+1. title, potente e curto (máx. ~10 palavras)
+2. virtue, uma virtude cristã clássica do dia
+3. scripture, versículo principal { reference, text, version: "ARC" } referência exata
+4. secondaryScripture, versículo de apoio { reference, text, version: "ARC" }
+5. reflection, 280–420 palavras; fale de você/nome; una fé + virtude + Cultura Cristã Ocidental + BioConservadorismo segundo a vida dele; nunca contradiga a Escritura
+6. prayer, 90–140 palavras
+7. action, uma ação concreta HOJE (espiritual + de preferência um ato corporal/familiar)
+8. closing, 2–3 frases de consignação/bênção
+9. tags, 4–8 tags em minúsculas de: fe, familia, proposito, salud, libertad, oracion, liderazgo, perseverancia, virtud, bioconservadurismo, cultura
+10. points, inteiro 20–28
 
 SOMENTE JSON:
 {
@@ -252,22 +252,22 @@ PERFIL DEL USUARIO:
 - Madurez espiritual: ${profile.spiritualMaturity}
 - Situación familiar: ${profile.familyStatus}
 - Propósito de vida: ${profile.purpose || 'no especificado'}
-- Ciudad / país: ${profile.city || '—'} / ${profile.country || '—'}
+- Ciudad / país: ${profile.city || '-'} / ${profile.country || '-'}
 - Enfoque actual: ${(profile.currentFocus || []).join(', ') || 'fe, familia'}
 - Luchas: ${(profile.struggles || []).join(', ') || 'ninguna especificada'}
 - Biblia preferida: ${bible}
 
 ESTRUCTURA REQUERIDA (más extensa y formativa):
-1. title — potente y corto (máx. ~10 palabras)
-2. virtue — una virtud cristiana clásica del día (ej. fortaleza, templanza, fe, caridad…)
-3. scripture — versículo principal { reference, text, version: "Reina Valera" } referencia exacta
-4. secondaryScripture — versículo de apoyo { reference, text, version: "Reina Valera" }
-5. reflection — 280–420 palabras; habla de tú/nombre; une fe + virtud + Cultura Cristiano-Occidental + BioConservadurismo según su vida; nunca contradigas la Escritura
-6. prayer — 90–140 palabras
-7. action — una acción concreta HOY (espiritual + preferible un acto corporal/familiar)
-8. closing — 2–3 frases de consignación/bendición
-9. tags — 4–8 tags en minúsculas de: fe, familia, proposito, salud, libertad, oracion, liderazgo, perseverancia, virtud, bioconservadurismo, cultura
-10. points — entero 20–28
+1. title, potente y corto (máx. ~10 palabras)
+2. virtue, una virtud cristiana clásica del día (ej. fortaleza, templanza, fe, caridad…)
+3. scripture, versículo principal { reference, text, version: "Reina Valera" } referencia exacta
+4. secondaryScripture, versículo de apoyo { reference, text, version: "Reina Valera" }
+5. reflection, 280–420 palabras; habla de tú/nombre; une fe + virtud + Cultura Cristiano-Occidental + BioConservadurismo según su vida; nunca contradigas la Escritura
+6. prayer, 90–140 palabras
+7. action, una acción concreta HOY (espiritual + preferible un acto corporal/familiar)
+8. closing, 2–3 frases de consignación/bendición
+9. tags, 4–8 tags en minúsculas de: fe, familia, proposito, salud, libertad, oracion, liderazgo, perseverancia, virtud, bioconservadurismo, cultura
+10. points, entero 20–28
 
 SOLO JSON:
 {

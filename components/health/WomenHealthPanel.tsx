@@ -138,7 +138,7 @@ export default function WomenHealthPanel({ lang = 'es', onLogged }: Props) {
       <div className="glass rounded-2xl p-4 border border-[var(--border-soft)] space-y-4">
         <p className="text-[11px] text-[var(--sage)]/80 leading-relaxed">
           {tx(
-            'Private on-device log. Body stewardship — not a medical diagnosis.',
+            'Private on-device log. Body stewardship, not a medical diagnosis.',
             'Registro privado en tu dispositivo. Úsalo para mayordomía del cuerpo, no como diagnóstico médico.',
             'Registro privado no seu dispositivo. Use para mordomia do corpo, não como diagnóstico médico.'
           )}
@@ -330,7 +330,7 @@ export default function WomenHealthPanel({ lang = 'es', onLogged }: Props) {
                   <span className="tabular-nums text-[var(--sage)]">{l.date}</span>
                   <span>{loc(FLOW_LABELS[l.flow])}</span>
                   <span className="text-[var(--sage)]/80">
-                    {l.symptoms?.length ? `${l.symptoms.length} sínt.` : '—'}
+                    {l.symptoms?.length ? `${l.symptoms.length} sínt.` : '-'}
                   </span>
                 </li>
               ))}

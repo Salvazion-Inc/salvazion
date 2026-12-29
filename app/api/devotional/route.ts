@@ -102,10 +102,10 @@ export async function POST(req: NextRequest) {
         note:
           quotaNote ||
           (profile.language === 'en'
-            ? 'Rules-based daily devotional. Sign in to use the Free AI daily slot — Premium is unlimited.'
+            ? 'Rules-based daily devotional. Sign in to use the Free AI daily slot, Premium is unlimited.'
             : profile.language === 'pt'
-              ? 'Devocional diário por regras. Entre para usar o cupo Free de IA — Premium é ilimitado.'
-              : 'Devocional diario por reglas. Inicia sesión para usar el cupo Free de IA — Premium es ilimitado.'),
+              ? 'Devocional diário por regras. Entre para usar o cupo Free de IA, Premium é ilimitado.'
+              : 'Devocional diario por reglas. Inicia sesión para usar el cupo Free de IA, Premium es ilimitado.'),
         aiConfigured: isXaiConfigured(),
         premium: false,
         usage: await peekAiQuota(user.id, 'devotional_ai', user.email),

@@ -494,7 +494,7 @@ export default function OnboardingPage() {
               <div className="flex justify-between gap-3">
                 <span className="text-[var(--sage)]">{t('onboarding.name')}</span>
                 <span className="font-medium text-right">
-                  {profile.name || '—'}
+                  {profile.name || '-'}
                 </span>
               </div>
               {age != null && (

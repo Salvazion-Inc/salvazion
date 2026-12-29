@@ -8,7 +8,7 @@ coverY: 0
 
 **Idioma:** [English](https://welcome.salvazion.org/) · [Español](https://welcome.salvazion.org/bienvenida/) · Português
 
-O Bitcoin nasceu como dinheiro entre pares, sem donos. Os metacapitalistas globalistas — BlackRock e semelhantes — o capturaram com ETFs e participação em acumuladores corporativos. Isso quebra a soberania e a descentralização.
+O Bitcoin nasceu como dinheiro entre pares, sem donos. Os metacapitalistas globalistas, BlackRock e semelhantes, o capturaram com ETFs e participação em acumuladores corporativos. Isso quebra a soberania e a descentralização.
 
 Por isso é preciso um **Bitcoin Patriótico** que defenda a Cultura Cristã Ocidental, o BioConservadorismo e a ordem antiglobalista.
 

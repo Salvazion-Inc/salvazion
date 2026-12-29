@@ -38,7 +38,7 @@ export const TERMS: Record<Language, LegalDoc> = {
       {
         heading: '1. Service description',
         paragraphs: [
-          'Salvazion is a freemium digital platform organized around three pillars — Salvation, Health, and Freedom — to help you grow in faith, steward the body, and practice responsible liberty. The Platform is formative, motivational, and community-oriented. It does not replace professional medical, psychological, legal, financial, tax, or pastoral advice.',
+          'Salvazion is a freemium digital platform organized around three pillars, Salvation, Health, and Freedom, to help you grow in faith, steward the body, and practice responsible liberty. The Platform is formative, motivational, and community-oriented. It does not replace professional medical, psychological, legal, financial, tax, or pastoral advice.',
           'Depending on your plan and device, the Platform may include:',
         ],
         bullets: [
@@ -83,7 +83,7 @@ export const TERMS: Record<Language, LegalDoc> = {
       {
         heading: '5. Health, sensors, photos, and wearables',
         paragraphs: [
-          'Health features — including sleep, hydration, meals, exercise, phone sensors, GPS when you enable it (for example outdoor climate or a churches map), Bluetooth heart rate, meal or body-composition photos, women’s health modules, clinical notes, and HealthKit / Health Connect / cloud wearables (Fitbit, Oura, WHOOP, Garmin) — are estimates and tracking tools. They are not medical devices, diagnoses, treatments, or clinical advice.',
+          'Health features, including sleep, hydration, meals, exercise, phone sensors, GPS when you enable it (for example outdoor climate or a churches map), Bluetooth heart rate, meal or body-composition photos, women’s health modules, clinical notes, and HealthKit / Health Connect / cloud wearables (Fitbit, Oura, WHOOP, Garmin), are estimates and tracking tools. They are not medical devices, diagnoses, treatments, or clinical advice.',
           'Consult a qualified health professional before changing habits, exercise, fasting, or diet. Use of sensors, camera, location, and device permissions is voluntary. Photo analysis produces educational estimates only and can be wrong.',
         ],
       },
@@ -111,7 +111,7 @@ export const TERMS: Record<Language, LegalDoc> = {
         heading: '9. Intellectual property',
         paragraphs: [
           'The Salvazion name and logo, the Community and Green Lion Kings community identity, Platform design, software, scores, and original editorial content belong to Salvazion, Inc. or are used under license. You receive a limited, revocable, non-transferable license to use the Platform for personal, non-commercial purposes.',
-          'Bible translations are used according to their rights: King James Version (public domain); Reina Valera 1909 (public domain — not Reina-Valera 1960, which we do not redistribute); Almeida historic text (public-domain Almeida lineage, presented in the Platform as ARC); Westminster Leningrad Codex (Hebrew) and Textus Receptus (Greek). You may not copy, resell, or exploit the Platform or its datasets beyond what those licenses and applicable law allow.',
+          'Bible translations are used according to their rights: King James Version (public domain); Reina Valera 1909 (public domain, not Reina-Valera 1960, which we do not redistribute); Almeida historic text (public-domain Almeida lineage, presented in the Platform as ARC); Westminster Leningrad Codex (Hebrew) and Textus Receptus (Greek). You may not copy, resell, or exploit the Platform or its datasets beyond what those licenses and applicable law allow.',
         ],
       },
       {
@@ -161,7 +161,7 @@ export const TERMS: Record<Language, LegalDoc> = {
       {
         heading: '1. Descripción del servicio',
         paragraphs: [
-          'Salvazion es una plataforma digital freemium organizada en tres pilares — Salvation, Health y Freedom — para crecer en la fe, cuidar el cuerpo y practicar una libertad responsable. La Plataforma es formativa, motivacional y comunitaria. No sustituye consejo médico, psicológico, legal, financiero, tributario ni pastoral profesional.',
+          'Salvazion es una plataforma digital freemium organizada en tres pilares, Salvation, Health y Freedom, para crecer en la fe, cuidar el cuerpo y practicar una libertad responsable. La Plataforma es formativa, motivacional y comunitaria. No sustituye consejo médico, psicológico, legal, financiero, tributario ni pastoral profesional.',
           'Según tu plan y dispositivo, la Plataforma puede incluir:',
         ],
         bullets: [
@@ -206,7 +206,7 @@ export const TERMS: Record<Language, LegalDoc> = {
       {
         heading: '5. Salud, sensores, fotos y wearables',
         paragraphs: [
-          'Las funciones de Health — sueño, hidratación, comidas, ejercicio, sensores del teléfono, GPS si lo activas (por ejemplo clima exterior o mapa de iglesias), frecuencia cardíaca Bluetooth, fotos de comida o composición corporal, salud femenina, notas clínicas y HealthKit / Health Connect / wearables en la nube (Fitbit, Oura, WHOOP, Garmin) — son estimaciones y herramientas de seguimiento. No son dispositivos médicos, diagnósticos, tratamientos ni consejo clínico.',
+          'Las funciones de Health, sueño, hidratación, comidas, ejercicio, sensores del teléfono, GPS si lo activas (por ejemplo clima exterior o mapa de iglesias), frecuencia cardíaca Bluetooth, fotos de comida o composición corporal, salud femenina, notas clínicas y HealthKit / Health Connect / wearables en la nube (Fitbit, Oura, WHOOP, Garmin), son estimaciones y herramientas de seguimiento. No son dispositivos médicos, diagnósticos, tratamientos ni consejo clínico.',
           'Consulta a un profesional de la salud antes de cambiar hábitos, ejercicio, ayuno o alimentación. El uso de sensores, cámara, ubicación y permisos del dispositivo es voluntario. El análisis de fotos produce solo estimaciones educativas y puede equivocarse.',
         ],
       },
@@ -234,7 +234,7 @@ export const TERMS: Record<Language, LegalDoc> = {
         heading: '9. Propiedad intelectual',
         paragraphs: [
           'El nombre y el logo Salvazion, la Comunidad y la identidad Green Lion Kings, el diseño de la Plataforma, software, scores y el contenido editorial propio pertenecen a Salvazion, Inc. o se usan bajo licencia. Recibes una licencia limitada, revocable y no transferible para usar la Plataforma con fines personales y no comerciales.',
-          'Las traducciones bíblicas se usan conforme a sus derechos: King James Version (dominio público); Reina Valera 1909 (dominio público — no Reina-Valera 1960, que no redistribuimos); texto histórico Almeida (linaje de dominio público, presentado en la Plataforma como ARC); Westminster Leningrad Codex (hebreo) y Textus Receptus (griego). No puedes copiar, revender ni explotar la Plataforma o sus conjuntos de datos más allá de lo que esas licencias y la ley permitan.',
+          'Las traducciones bíblicas se usan conforme a sus derechos: King James Version (dominio público); Reina Valera 1909 (dominio público, no Reina-Valera 1960, que no redistribuimos); texto histórico Almeida (linaje de dominio público, presentado en la Plataforma como ARC); Westminster Leningrad Codex (hebreo) y Textus Receptus (griego). No puedes copiar, revender ni explotar la Plataforma o sus conjuntos de datos más allá de lo que esas licencias y la ley permitan.',
         ],
       },
       {
@@ -284,7 +284,7 @@ export const TERMS: Record<Language, LegalDoc> = {
       {
         heading: '1. Descrição do serviço',
         paragraphs: [
-          'A Salvazion é uma plataforma digital freemium organizada em três pilares — Salvation, Health e Freedom — para crescer na fé, cuidar do corpo e praticar uma liberdade responsável. A Plataforma é formativa, motivacional e comunitária. Não substitui aconselhamento médico, psicológico, jurídico, financeiro, tributário nem pastoral profissional.',
+          'A Salvazion é uma plataforma digital freemium organizada em três pilares, Salvation, Health e Freedom, para crescer na fé, cuidar do corpo e praticar uma liberdade responsável. A Plataforma é formativa, motivacional e comunitária. Não substitui aconselhamento médico, psicológico, jurídico, financeiro, tributário nem pastoral profissional.',
           'Conforme o seu plano e dispositivo, a Plataforma pode incluir:',
         ],
         bullets: [
@@ -329,7 +329,7 @@ export const TERMS: Record<Language, LegalDoc> = {
       {
         heading: '5. Saúde, sensores, fotos e wearables',
         paragraphs: [
-          'As funções de Health — sono, hidratação, refeições, exercício, sensores do telefone, GPS se você ativar (por exemplo clima externo ou mapa de igrejas), frequência cardíaca Bluetooth, fotos de refeição ou composição corporal, saúde feminina, notas clínicas e HealthKit / Health Connect / wearables na nuvem (Fitbit, Oura, WHOOP, Garmin) — são estimativas e ferramentas de acompanhamento. Não são dispositivos médicos, diagnósticos, tratamentos nem aconselhamento clínico.',
+          'As funções de Health, sono, hidratação, refeições, exercício, sensores do telefone, GPS se você ativar (por exemplo clima externo ou mapa de igrejas), frequência cardíaca Bluetooth, fotos de refeição ou composição corporal, saúde feminina, notas clínicas e HealthKit / Health Connect / wearables na nuvem (Fitbit, Oura, WHOOP, Garmin), são estimativas e ferramentas de acompanhamento. Não são dispositivos médicos, diagnósticos, tratamentos nem aconselhamento clínico.',
           'Consulte um profissional de saúde antes de mudar hábitos, exercício, jejum ou alimentação. O uso de sensores, câmera, localização e permissões do dispositivo é voluntário. A análise de fotos produz apenas estimativas educativas e pode errar.',
         ],
       },
@@ -357,7 +357,7 @@ export const TERMS: Record<Language, LegalDoc> = {
         heading: '9. Propriedade intelectual',
         paragraphs: [
           'O nome e o logo Salvazion, a Comunidade e a identidade Green Lion Kings, o design da Plataforma, software, scores e o conteúdo editorial próprio pertencem à Salvazion, Inc. ou são usados sob licença. Você recebe uma licença limitada, revogável e intransferível para usar a Plataforma para fins pessoais e não comerciais.',
-          'As traduções bíblicas são usadas conforme os respectivos direitos: King James Version (domínio público); Reina Valera 1909 (domínio público — não Reina-Valera 1960, que não redistribuímos); texto histórico Almeida (linhagem de domínio público, apresentado na Plataforma como ARC); Westminster Leningrad Codex (hebraico) e Textus Receptus (grego). Você não pode copiar, revender ou explorar a Plataforma ou seus conjuntos de dados além do que essas licenças e a lei permitirem.',
+          'As traduções bíblicas são usadas conforme os respectivos direitos: King James Version (domínio público); Reina Valera 1909 (domínio público, não Reina-Valera 1960, que não redistribuímos); texto histórico Almeida (linhagem de domínio público, apresentado na Plataforma como ARC); Westminster Leningrad Codex (hebraico) e Textus Receptus (grego). Você não pode copiar, revender ou explorar a Plataforma ou seus conjuntos de dados além do que essas licenças e a lei permitirem.',
         ],
       },
       {

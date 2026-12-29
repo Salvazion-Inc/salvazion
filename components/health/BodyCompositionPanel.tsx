@@ -141,31 +141,31 @@ export default function BodyCompositionPanel({
     [
       {
         label: tx('Weight', 'Peso', 'Peso'),
-        value: a.weightKg != null ? `${a.weightKg} kg` : '—',
+        value: a.weightKg != null ? `${a.weightKg} kg` : '-',
       },
       {
         label: tx('Muscle mass', 'Masa muscular', 'Massa muscular'),
-        value: a.muscleMassKg != null ? `${a.muscleMassKg} kg` : '—',
+        value: a.muscleMassKg != null ? `${a.muscleMassKg} kg` : '-',
       },
       {
         label: tx('Bone mass', 'Masa ósea', 'Massa óssea'),
-        value: a.boneMassKg != null ? `${a.boneMassKg} kg` : '—',
+        value: a.boneMassKg != null ? `${a.boneMassKg} kg` : '-',
       },
       {
         label: tx('Residual mass', 'Masa residual', 'Massa residual'),
-        value: a.residualMassKg != null ? `${a.residualMassKg} kg` : '—',
+        value: a.residualMassKg != null ? `${a.residualMassKg} kg` : '-',
       },
       {
         label: tx('Fat / skin', 'Grasa / piel', 'Gordura / pele'),
-        value: a.skinFatMassKg != null ? `${a.skinFatMassKg} kg` : '—',
+        value: a.skinFatMassKg != null ? `${a.skinFatMassKg} kg` : '-',
       },
       {
         label: tx('Body fat %', '% grasa', '% gordura'),
-        value: a.bodyFatPercent != null ? `${a.bodyFatPercent}%` : '—',
+        value: a.bodyFatPercent != null ? `${a.bodyFatPercent}%` : '-',
       },
       {
         label: 'BMI',
-        value: a.bmi != null ? String(a.bmi) : '—',
+        value: a.bmi != null ? String(a.bmi) : '-',
       },
     ] as const;
 
@@ -182,9 +182,9 @@ export default function BodyCompositionPanel({
       <div className="glass rounded-2xl p-4 border border-[var(--border-soft)] space-y-3.5">
         <p className="text-[11px] text-[var(--sage)]/80 leading-relaxed">
           {tx(
-            'Upload four swimsuit photos: front, back, right side and left side. Salvazion AI estimates weight and mass fractionation (muscle, bone, residual, fat/skin) and tracks changes over time. Educational estimate — not DEXA.',
-            'Sube cuatro fotos en traje de baño: frente, espalda, lado derecho e izquierdo. La IA Salvazion estima peso y fraccionamiento (muscular, ósea, residual, grasa/piel) y guarda el progreso en el tiempo. Estimación educativa — no es DEXA.',
-            'Envie quatro fotos de maiô: frente, costas, lado direito e esquerdo. A IA Salvazion estima peso e fracionamento (muscular, óssea, residual, gordura/pele) e guarda o progresso no tempo. Estimativa educativa — não é DEXA.'
+            'Upload four swimsuit photos: front, back, right side and left side. Salvazion AI estimates weight and mass fractionation (muscle, bone, residual, fat/skin) and tracks changes over time. Educational estimate, not DEXA.',
+            'Sube cuatro fotos en traje de baño: frente, espalda, lado derecho e izquierdo. La IA Salvazion estima peso y fraccionamiento (muscular, ósea, residual, grasa/piel) y guarda el progreso en el tiempo. Estimación educativa, no es DEXA.',
+            'Envie quatro fotos de maiô: frente, costas, lado direito e esquerdo. A IA Salvazion estima peso e fracionamento (muscular, óssea, residual, gordura/pele) e guarda o progresso no tempo. Estimativa educativa, não é DEXA.'
           )}
         </p>
 
@@ -355,7 +355,7 @@ export default function BodyCompositionPanel({
                   <div
                     key={`${p.date}-${i}`}
                     className="flex-1 flex flex-col items-center gap-0.5"
-                    title={`${p.date}: ${p.weightKg ?? '—'} kg`}
+                    title={`${p.date}: ${p.weightKg ?? '-'} kg`}
                   >
                     <div
                       className="w-full max-w-[18px] rounded-t bg-[#4A9EFF]/85"

@@ -8,7 +8,7 @@ coverY: 0
 
 **Idioma:** [English](../README.md) · Español · [Português](../pt/README.md)
 
-Bitcoin nació como efectivo entre pares, sin amos. Los metacapitalistas globalistas —BlackRock y similares— lo capturaron con ETFs y participación en acumuladores corporativos. Eso rompe la soberanía y la descentralización.
+Bitcoin nació como efectivo entre pares, sin amos. Los metacapitalistas globalistas, BlackRock y similares, lo capturaron con ETFs y participación en acumuladores corporativos. Eso rompe la soberanía y la descentralización.
 
 Por eso hace falta un **Bitcoin Patriótico** que defienda la Cultura Cristiana Occidental, el BioConservadurismo y el orden antiglobalista.
 

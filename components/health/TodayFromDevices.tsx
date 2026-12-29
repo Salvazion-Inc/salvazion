@@ -79,16 +79,16 @@ export default function TodayFromDevices({
   if (c) {
     metrics.push({
       label: t('health.devices.steps'),
-      value: c.steps > 0 ? String(Math.round(c.steps)) : '—',
+      value: c.steps > 0 ? String(Math.round(c.steps)) : '-',
     });
     metrics.push({
       label: t('health.devices.active'),
-      value: c.activeMinutes > 0 ? `${c.activeMinutes} min` : '—',
+      value: c.activeMinutes > 0 ? `${c.activeMinutes} min` : '-',
     });
     metrics.push({
       label: t('health.devices.sleep'),
       value:
-        c.sleepHours != null ? `${c.sleepHours.toFixed(1)} h` : '—',
+        c.sleepHours != null ? `${c.sleepHours.toFixed(1)} h` : '-',
     });
     if (c.restingHr != null || c.avgHeartRate != null) {
       metrics.push({

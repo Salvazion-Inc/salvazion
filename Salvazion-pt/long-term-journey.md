@@ -8,14 +8,14 @@ icon: rocket-launch
 
 A Salvazion não é um desafio de 30 dias. É uma mudança de era que se entra um dia de cada vez.
 
-## Ano 0 — seja usuário, não espectador
+## Ano 0: seja usuário, não espectador
 
 1. Aprenda por que existimos: Propósito, Guerra espiritual, Cultura, BioConservadorismo, Patriotismo, os [12 Salvators](12-salvators.md).
 2. [Crie sua conta](create-your-account.md) e instale o PWA.
 3. Termine o onboarding. Complete a primeira agenda, o primeiro ato Salvation e o primeiro ato Health.
 4. Convide a sua casa para a Comunidade.
 
-## Ano 1 — transforme os três pilares em calendário
+## Ano 1: transforme os três pilares em calendário
 
 Quando os limites Free de IA interromperem a Salvazion AI, [assine o Premium](premium.md). Mantenha $SALVAZION se quiser pele na luta monetária. Não confunda um token com um sacramento.
 

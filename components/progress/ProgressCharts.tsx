@@ -363,7 +363,7 @@ export default function ProgressCharts({
                   value={
                     bodyStepsAvg > 0
                       ? String(bodyStepsAvg)
-                      : '—'
+                      : '-'
                   }
                   hint={t('charts.bodyStepsAvg')}
                 />
@@ -371,7 +371,7 @@ export default function ProgressCharts({
                   label={t('health.devices.active')}
                   value={(() => {
                     const withD = body.filter((d) => d.activeMinutes > 0);
-                    if (!withD.length) return '—';
+                    if (!withD.length) return '-';
                     const avg = Math.round(
                       withD.reduce((a, d) => a + d.activeMinutes, 0) /
                         withD.length
@@ -384,7 +384,7 @@ export default function ProgressCharts({
                   label={t('health.devices.sleep')}
                   value={(() => {
                     const withD = body.filter((d) => d.sleepHours != null);
-                    if (!withD.length) return '—';
+                    if (!withD.length) return '-';
                     const avg =
                       withD.reduce((a, d) => a + (d.sleepHours || 0), 0) /
                       withD.length;
@@ -837,7 +837,7 @@ function BodyWeekChart({
                 background: d.steps > 0 ? PILLAR_COLORS.health.solid : 'var(--border-soft)',
                 opacity: d.steps > 0 ? 0.95 : 0.35,
               }}
-              title={`${d.steps} steps · ${d.activeMinutes} min · sleep ${d.sleepHours ?? '—'}`}
+              title={`${d.steps} steps · ${d.activeMinutes} min · sleep ${d.sleepHours ?? '-'}`}
             />
           </div>
         );

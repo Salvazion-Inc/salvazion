@@ -498,25 +498,25 @@ export default function WearablesPanel({ onAutoLog, onSleepSynced }: Props) {
             </div>
             <div className="text-center py-2">
               <p className="text-4xl font-bold text-white tabular-nums">
-                {liveHr.currentBpm ?? '—'}
+                {liveHr.currentBpm ?? '-'}
               </p>
               <p className="text-xs text-[var(--sage)]">bpm</p>
             </div>
             <div className="grid grid-cols-3 gap-2 text-center text-[10px] text-[var(--sage)]">
               <div>
-                <p className="text-sm text-white font-semibold">{liveHr.minBpm ?? '—'}</p>
+                <p className="text-sm text-white font-semibold">{liveHr.minBpm ?? '-'}</p>
                 min
               </div>
               <div>
                 <p className="text-sm text-white font-semibold">
                   {liveHr.samples
                     ? Math.round(liveHr.sumBpm / liveHr.samples)
-                    : '—'}
+                    : '-'}
                 </p>
                 avg
               </div>
               <div>
-                <p className="text-sm text-white font-semibold">{liveHr.maxBpm ?? '—'}</p>
+                <p className="text-sm text-white font-semibold">{liveHr.maxBpm ?? '-'}</p>
                 max
               </div>
             </div>

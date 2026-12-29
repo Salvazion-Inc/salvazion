@@ -195,7 +195,7 @@ function normalizeMeal(raw: Record<string, unknown>) {
       const name = typeof o.name === 'string' ? o.name.slice(0, 80) : '';
       const portion = typeof o.portion === 'string' ? o.portion.slice(0, 80) : '';
       if (!name) return null;
-      return { name, portion: portion || '—' };
+      return { name, portion: portion || '-' };
     })
     .filter(Boolean) as { name: string; portion: string }[];
 

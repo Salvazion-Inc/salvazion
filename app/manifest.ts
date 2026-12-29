@@ -7,7 +7,7 @@ import { PURPOSE } from '@/lib/seo/config';
  */
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: 'Salvazion — Salvation · Health · Freedom',
+    name: 'Salvazion: Salvation · Health · Freedom',
     short_name: 'Salvazion',
     description:
       `${PURPOSE}. Offline Bible, devotionals, health and wearables, Freedom library, Community (Green Lion Kings), Salvazion AI and $SALVAZION on Solana.`,

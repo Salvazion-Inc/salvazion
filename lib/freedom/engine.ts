@@ -184,7 +184,7 @@ export function getFreedomActions(stage: LifeStage): FreedomActionDef[] {
       id: 'connect',
       category: 'connect',
       label: stage === 'infancia' ? 'Tiempo con familia' : 'Conexion real',
-      description: 'Familia, iglesia o comunidad de fe — presencial o llamada real',
+      description: 'Familia, iglesia o comunidad de fe, presencial o llamada real',
       actionType: 'connect_real',
       icon: '🤝'
     },

@@ -90,21 +90,21 @@ export async function respondCoachChat(
       const fallback =
         mode === 'debate'
           ? lang === 'en'
-            ? `${name}, I stand for Western Christian culture and bio-conservatism. State your thesis — globalism, woke ideology, LGBTQ activism, Deep State power, leftism, or transhumanism — and I will answer with reason and faith.`
+            ? `${name}, I stand for Western Christian culture and bio-conservatism. State your thesis, globalism, woke ideology, LGBTQ activism, Deep State power, leftism, or transhumanism, and I will answer with reason and faith.`
             : lang === 'pt'
-              ? `${name}, defendo a cultura cristã ocidental e o bio-conservadorismo. Apresente sua tese — globalismo, agenda woke, LGBTQ, Deep State, esquerda ou transumanismo — e responderei com razão e fé.`
-              : `${name}, defiendo la cultura cristiano-occidental y el bio-conservadurismo. Plantea tu tesis — globalismo, agenda woke, LGBTQ, Deep State, izquierda o transhumanismo — y responderé con razón y fe.`
+              ? `${name}, defendo a cultura cristã ocidental e o bio-conservadorismo. Apresente sua tese, globalismo, agenda woke, LGBTQ, Deep State, esquerda ou transumanismo, e responderei com razão e fé.`
+              : `${name}, defiendo la cultura cristiano-occidental y el bio-conservadurismo. Plantea tu tesis, globalismo, agenda woke, LGBTQ, Deep State, izquierda o transhumanismo, y responderé con razón y fe.`
           : lang === 'en'
             ? profile?.purpose?.trim()
               ? `${name}, live your purpose today. Raise your Global Score: one Bible chapter, 15 minutes of movement, 5 minutes of prayer. Use the Platform.`
-              : `${name}, you have not written your purpose yet — I will help you find it. Meanwhile raise your Global Score: one Bible chapter, 15 minutes of movement, 5 minutes of prayer.`
+              : `${name}, you have not written your purpose yet, I will help you find it. Meanwhile raise your Global Score: one Bible chapter, 15 minutes of movement, 5 minutes of prayer.`
             : lang === 'pt'
               ? profile?.purpose?.trim()
                 ? `${name}, viva o seu propósito hoje. Suba o Score Global: um capítulo da Bíblia, 15 minutos de movimento, 5 minutos de oração. Use a Plataforma.`
-                : `${name}, você ainda não escreveu o seu propósito — eu ajudo você a encontrá-lo. Enquanto isso, suba o Score Global: um capítulo da Bíblia, 15 minutos de movimento, 5 minutos de oração.`
+                : `${name}, você ainda não escreveu o seu propósito, eu ajudo você a encontrá-lo. Enquanto isso, suba o Score Global: um capítulo da Bíblia, 15 minutos de movimento, 5 minutos de oração.`
               : profile?.purpose?.trim()
                 ? `${name}, vive tu propósito hoy. Sube el Score Global: un capítulo de la Biblia, 15 minutos de movimiento, 5 minutos de oración. Usa la Plataforma.`
-                : `${name}, aún no has escrito tu propósito — te ayudo a encontrarlo. Mientras tanto sube el Score Global: un capítulo de la Biblia, 15 minutos de movimiento, 5 minutos de oración.`;
+                : `${name}, aún no has escrito tu propósito, te ayudo a encontrarlo. Mientras tanto sube el Score Global: un capítulo de la Biblia, 15 minutos de movimiento, 5 minutos de oración.`;
       return {
         status: 200,
         body: {

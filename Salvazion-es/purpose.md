@@ -12,7 +12,7 @@ Nuestro Propósito Transformador Masivo es **Restaurar la Salvación, la Salud y
 
 Es una declaración enorme y audaz. Inspira a los miembros de nuestra comunidad a mirar adelante, trabajar con pasión y concentrarse en este propósito: un futuro distinto mediante tecnologías exponenciales, innovación y proyectos al servicio de las personas.
 
-El mundo secular te quita espíritu, mente, cuerpo y alma. **Salvazion te los devuelve** — en una sola Plataforma.
+El mundo secular te quita espíritu, mente, cuerpo y alma. **Salvazion te los devuelve** en una sola Plataforma.
 
 Ya no partimos la misión en productos separados. Salvation, Health y Freedom viven juntas en una App: hábitos, scores, comunidad y soberanía económica en Solana, en tu bolsillo.
 
@@ -24,10 +24,10 @@ Este propósito invita a soñar en grande. ¿Vale la pena perseguirlo en tu vida
 
 ## Tu camino desde esta página
 
-1. **Aprende** — [Guerra espiritual](spiritual-warfare.md), [Cultura Cristiana Occidental](western-christian-culture.md), [BioConservadurismo](bioconservatism-vs-transhumanism.md), [Patriotismo](patriotism-vs-globalism.md), [12 Salvators](12-salvators.md).
-2. **Entra** — [La Plataforma](the-platform.md) y [crea tu cuenta gratis](create-your-account.md).
-3. **Vive** — [usa la App](how-to-use-the-app.md) todos los días.
-4. **Comprométete** — [suscríbete a Premium](premium.md).
+1. **Aprende**: [Guerra espiritual](spiritual-warfare.md), [Cultura Cristiana Occidental](western-christian-culture.md), [BioConservadurismo](bioconservatism-vs-transhumanism.md), [Patriotismo](patriotism-vs-globalism.md), [12 Salvators](12-salvators.md).
+2. **Entra**: [La Plataforma](the-platform.md) y [crea tu cuenta gratis](create-your-account.md).
+3. **Vive**: [usa la App](how-to-use-the-app.md) todos los días.
+4. **Comprométete**: [suscríbete a Premium](premium.md).
 
 {% hint style="success" %}
 **Únete a la Comunidad ahora.** [Crea tu cuenta gratis](https://salvazion.org/auth/signup) · [Inicia sesión](https://salvazion.org/auth/login) · [Pasa a Premium](https://salvazion.org/hub/premium)

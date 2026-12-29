@@ -775,7 +775,7 @@ export function getLifeStageLabel(
       adult: 'Adultez',
       mature: 'Madurez',
       senior: 'Senior',
-      unknown: '—',
+      unknown: '-',
     },
     en: {
       infancia: 'Childhood',
@@ -784,7 +784,7 @@ export function getLifeStageLabel(
       adult: 'Adulthood',
       mature: 'Mature',
       senior: 'Senior',
-      unknown: '—',
+      unknown: '-',
     },
     pt: {
       infancia: 'Infância',
@@ -793,7 +793,7 @@ export function getLifeStageLabel(
       adult: 'Vida adulta',
       mature: 'Madureza',
       senior: 'Sênior',
-      unknown: '—',
+      unknown: '-',
     },
   };
   return (labels[lang] ?? labels.en)[stage];

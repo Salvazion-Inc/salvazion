@@ -111,5 +111,5 @@ export interface GreenLionCoach {
   name: 'Salvazion AI';
   role: 'Propósito · Score · Plataforma';
   pillars: ['Espiritual', 'Físico', 'Mental'];
-  motto: 'Logra tu propósito — o encuéntralo. Sube el Score Global. Saca el máximo de la Plataforma.';
+  motto: 'Logra tu propósito, o encuéntralo. Sube el Score Global. Saca el máximo de la Plataforma.';
 }

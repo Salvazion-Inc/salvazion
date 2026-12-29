@@ -27,7 +27,7 @@ Este Welcome não é um folheto. É o caminho: da primeira convicção a um memb
 
 | Passo | O que você faz | Onde |
 | ----- | -------------- | ---- |
-| **1. Aprenda** | Por que lutamos: Propósito, Guerra espiritual, Cultura Cristã Ocidental, BioConservadorismo, Patriotismo, os 12 Salvators | Este Welcome — seção 1 |
+| **1. Aprenda** | Por que lutamos: Propósito, Guerra espiritual, Cultura Cristã Ocidental, BioConservadorismo, Patriotismo, os 12 Salvators | Este Welcome, seção 1 |
 | **2. Entre** | Crie sua conta grátis. Faça login. Instale o PWA | [salvazion.org/auth/signup](https://salvazion.org/auth/signup) |
 | **3. Viva** | Use a Plataforma: Hub, Bíblia, Saúde, Freedom, Comunidade, Salvazion AI | [salvazion.org/hub/dashboard](https://salvazion.org/hub/dashboard) |
 | **4. Comprometa-se** | Assine o Premium quando não quiser racionar a Salvazion AI | [salvazion.org/hub/premium](https://salvazion.org/hub/premium)
@@ -60,7 +60,7 @@ Se você só lê e nunca entra, estudou uma guerra à qual se recusou a se junta
 * **Health** é o corpo sagrado como templo, a vida como pacto, defendida contra os mercadores do engano transumano e os arquitetos da decadência fabricada.
 * **Freedom** é a herança do Ocidente, forjada na cristandade, hoje sitiada pelas correntes do globalismo e do relativismo moral.
 
-Na Plataforma não são metáforas. São uma agenda diária, scores, uma Bíblia, sensores, uma biblioteca Freedom e **Salvazion AI** — um coach que te ajuda a viver o teu propósito, subir o Score Global, e não te bajula.
+Na Plataforma não são metáforas. São uma agenda diária, scores, uma Bíblia, sensores, uma biblioteca Freedom e **Salvazion AI**: um coach que te ajuda a viver o teu propósito, subir o Score Global, e não te bajula.
 
 ## Quem somos
 
@@ -68,7 +68,7 @@ A Salvazion é a **Comunidade** dos fiéis, dos ferozes, dos que não cedem. A c
 
 Somos a **Comunidade Global** que defende a **Cultura Cristã Ocidental** não como nostalgia, mas como o último baluarte da verdade, da beleza e da ordem. Somos a vanguarda do **BioConservadorismo**: guardiões da lei natural escrita no sangue e no osso. Rejeitamos a abominação de o homem se fazer Deus.
 
-Isto é **Guerra espiritual**. O inimigo não é só carne e sangue: são principados e potestades — ideologias de morte disfarçadas de progresso, culturas de esterilidade vestidas de libertação.
+Isto é **Guerra espiritual**. O inimigo não é só carne e sangue: são principados e potestades, ideologias de morte disfarçadas de progresso, culturas de esterilidade vestidas de libertação.
 
 Lutamos com a oração como espada, a verdade como escudo e a comunidade como fortaleza.
 

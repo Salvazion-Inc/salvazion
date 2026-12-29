@@ -4,7 +4,7 @@ import { SEO, absoluteUrl, ogImageMetadata } from '@/lib/seo/config';
 export const metadata: Metadata = {
   title: 'Create free account | Crear cuenta gratis',
   description:
-    'Join Salvazion free — offline Bible, devotionals, health scores, Freedom library and Solana. Upgrade to Premium anytime. Únete gratis a Salvazion.',
+    'Join Salvazion free, offline Bible, devotionals, health scores, Freedom library and Solana. Upgrade to Premium anytime. Únete gratis a Salvazion.',
   alternates: {
     canonical: absoluteUrl('/auth/signup'),
   },

@@ -71,9 +71,9 @@ export default function SleepBreathPanel({ lang = 'en' }: Props) {
       <div className="glass rounded-2xl p-4 border border-[var(--border-soft)]">
         <p className="text-[12px] text-[var(--sage)] leading-relaxed text-pretty">
           {tx(
-            '4-7-8 downshift to fall asleep. It prepares the body God gave you — it does not replace prayer.',
-            'Descenso 4-7-8 para dormir. Prepara el cuerpo que Dios te dio — no reemplaza la oración.',
-            'Descida 4-7-8 para dormir. Prepara o corpo que Deus deu a você — não substitui a oração.'
+            '4-7-8 downshift to fall asleep. It prepares the body God gave you, it does not replace prayer.',
+            'Descenso 4-7-8 para dormir. Prepara el cuerpo que Dios te dio, no reemplaza la oración.',
+            'Descida 4-7-8 para dormir. Prepara o corpo que Deus deu a você, não substitui a oração.'
           )}
         </p>
 

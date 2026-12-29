@@ -201,7 +201,7 @@ export const DEVOTIONALS_EN: Omit<Devotional, 'id' | 'date' | 'personalizedFor'>
       text: 'What? know ye not that your body is the temple of the Holy Ghost which is in you, which ye have of God, and ye are not your own? For ye are bought with a price: therefore glorify God in your body, and in your spirit, which are God\'s.',
       version: 'King James Version'
     },
-    reflection: 'Bio-conservatism begins in your own flesh. Caring for sleep, movement, food and fasting is not vanity — it is stewardship. While the culture promotes the destruction of the body, you choose to honor the temple God gave you.',
+    reflection: 'Bio-conservatism begins in your own flesh. Caring for sleep, movement, food and fasting is not vanity, it is stewardship. While the culture promotes the destruction of the body, you choose to honor the temple God gave you.',
     prayer: 'Holy Spirit who dwells in me, help me treat this body with respect. Give me discipline for sleep, exercise and food. May my health glorify God.',
     action: 'Today complete at least one: 20 min of intense movement, plan 7+ hours of sleep, or a conscious partial fast.',
     tags: ['salud', 'disciplina', 'fe'],

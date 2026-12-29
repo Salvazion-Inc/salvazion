@@ -154,7 +154,7 @@ function movementEfficiency(day: DaySensorIndicators): Biomarker {
     labelEn: 'Movement efficiency',
     labelPt: 'Eficiência de movimento',
     score: day.activeMinutes > 0 ? Math.round(score) : null,
-    display: day.activeMinutes > 0 ? `${Math.round(cadence)} pasos/min act.` : '—',
+    display: day.activeMinutes > 0 ? `${Math.round(cadence)} pasos/min act.` : '-',
     status: day.activeMinutes > 0 ? statusFromScore(score) : 'unknown',
     source: 'derived',
     category: 'exercise',

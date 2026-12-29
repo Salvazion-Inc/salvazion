@@ -3,7 +3,7 @@ icon: play
 cover: .gitbook/assets/Salvazion App the platform that restores the human person.png
 coverY: 0
 description: >-
-  How to live Salvation, Health and Freedom inside the Salvazion Platform — Hub,
+  How to live Salvation, Health and Freedom inside the Salvazion Platform, Hub,
   Bible, Health, Freedom, Community, Salvazion AI and $SALVAZION.
 ---
 
@@ -15,22 +15,22 @@ Open the Hub: [https://salvazion.org/hub/dashboard](https://salvazion.org/hub/da
 
 ## The Hub (Dashboard)
 
-The Hub is home. Scores for Salvation, Health and Freedom. Today's agenda. The next faithful action — not another feed.
+The Hub is home. Scores for Salvation, Health and Freedom. Today's agenda. The next faithful action, not another feed.
 
 Start here every morning. Close here every night. Discipline is a calendar, not a mood.
 
 Prayer does **not** live on the Dashboard. Open **Salvation → Prayer** to write, edit, reorder by priority and pray.
 
-## Salvation — awakened soul
+## Salvation: awakened soul
 
-* **Bible** — full offline library (Spanish, English, Portuguese and originals). Read, search, concordance. The Word first — not cross-less mindfulness.
-* **Devotional** — a daily text aligned to Scripture, virtue and BioConservatism.
-* **Prayer** — motives you can **edit** and **rank by priority**. Start a **prayer session** and walk the list in order. Mark prayed or answered.
-* **Score** — streaks and measurable spiritual consistency. What is not measured dissolves.
+* **Bible**: full offline library (Spanish, English, Portuguese and originals). Read, search, concordance. The Word first, not cross-less mindfulness.
+* **Devotional**: a daily text aligned to Scripture, virtue and BioConservatism.
+* **Prayer**: motives you can **edit** and **rank by priority**. Start a **prayer session** and walk the list in order. Mark prayed or answered.
+* **Score**: streaks and measurable spiritual consistency. What is not measured dissolves.
 
 Open: [salvazion.org/hub/bible](https://salvazion.org/hub/bible) · [salvazion.org/hub/bible?tab=prayer](https://salvazion.org/hub/bible?tab=prayer) · [salvazion.org/hub/devotional](https://salvazion.org/hub/devotional)
 
-## Health — temple in motion
+## Health: temple in motion
 
 * Log sleep, hydration, sun, meals and sport.
 * Use **phone sensors** and **Bluetooth heart rate**.
@@ -41,18 +41,18 @@ This is practical BioConservatism. The body is not hardware to upgrade. It is a 
 
 Open: [salvazion.org/hub/health](https://salvazion.org/hub/health)
 
-## Freedom — mind and legacy
+## Freedom: mind and legacy
 
-* **X Articles** by [@salvazion\_](https://x.com/salvazion_) — long-form on faith, family, freedom, technology and Western Christian Culture.
+* **X Articles** by [@salvazion\_](https://x.com/salvazion_), long-form on faith, family, freedom, technology and Western Christian Culture.
 * Books, YouTube channels and a **360° drone map** of churches near your home.
 * **Community**. Invite family, brothers in the faith, friends and colleagues. Members are **Green Lion Kings**. No one fights alone.
-* **$SALVAZION** — connect a Solana wallet (Jupiter Mobile, Phantom, Solflare) and swap. We never custody your keys.
+* **$SALVAZION**: connect a Solana wallet (Jupiter Mobile, Phantom, Solflare) and swap. We never custody your keys.
 
 Open: [salvazion.org/hub/freedom](https://salvazion.org/hub/freedom)
 
-## Salvazion AI — purpose, Score and Platform
+## Salvazion AI: purpose, Score and Platform
 
-**Salvazion AI** helps you live the purpose you wrote — or find it if it is still blank. It motivates you to raise your Global Score and to use the Platform at full potential: Devotional, Bible, Health, Freedom, Community. Firm and hopeful. It is the coach — not the logo, and not the community.
+**Salvazion AI** helps you live the purpose you wrote, or find it if it is still blank. It motivates you to raise your Global Score and to use the Platform at full potential: Devotional, Bible, Health, Freedom, Community. Firm and hopeful. It is the coach, not the logo, and not the community.
 
 * Free: limited coach, voice and devotionals (hold $SALVAZION on-chain → those Free limits **double**)
 * Premium → **unlimited** coach, voice, devotionals and vision tools

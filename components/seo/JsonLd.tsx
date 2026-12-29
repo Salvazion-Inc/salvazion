@@ -157,9 +157,9 @@ export default function JsonLd() {
         'Health tracking, sensors and wearables',
         'Freedom library, churches map and media',
         'Community of Green Lion Kings',
-        'Salvazion AI — purpose, Global Score and Platform coach',
+        'Salvazion AI, purpose, Global Score and Platform coach',
         '$SALVAZION on Solana',
-        'Salvazion Blog — X Articles on Salvation, Health and Freedom',
+        'Salvazion Blog, X Articles on Salvation, Health and Freedom',
       ],
     },
     {
@@ -167,7 +167,7 @@ export default function JsonLd() {
       '@id': `${absoluteUrl()}/#blog`,
       name: 'Salvazion Blog',
       description:
-        'Long-form articles from @salvazion_ on Salvation, Health and Freedom — faith, family, body, sovereignty and Western Christian Culture. Read on X.',
+        'Long-form articles from @salvazion_ on Salvation, Health and Freedom, faith, family, body, sovereignty and Western Christian Culture. Read on X.',
       url: `${absoluteUrl()}/#blog`,
       inLanguage: ['en', 'es', 'pt'],
       publisher: { '@id': `${absoluteUrl()}/#organization` },

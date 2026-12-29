@@ -157,7 +157,7 @@ export function buildFabNudges(
       id: 'purpose-empty',
       tone: 'focus',
       text: tx(
-        `${name}, no purpose yet. Write it — your compass.`,
+        `${name}, no purpose yet. Write it, your compass.`,
         `${name}, aún no hay propósito. Escríbelo: es tu brújula.`,
         `${name}, ainda sem propósito. Escreva: é a sua bússola.`
       ),
@@ -238,7 +238,7 @@ export function buildFabNudges(
         id: 'score-high',
         tone: 'celebrate',
         text: tx(
-          `${name}! Global Score ${global}. Guard it — it serves your purpose.`,
+          `${name}! Global Score ${global}. Guard it, it serves your purpose.`,
           `¡${name}! Score Global ${global}. Protégelo: sirve a tu propósito.`,
           `${name}! Score Global ${global}. Proteja-o: sirva ao seu propósito.`
         ),
@@ -577,9 +577,9 @@ export function buildFabNudges(
       ),
       href: HREF.premium,
       cta: tx(
-        'Upgrade to Premium — $49/mo',
-        'Mejorar a Premium — $49/mes',
-        'Passar para Premium — $49/mês'
+        'Upgrade to Premium: $49/mo',
+        'Mejorar a Premium: $49/mes',
+        'Passar para Premium: $49/mês'
       ),
     });
   } else {

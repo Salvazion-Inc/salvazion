@@ -388,13 +388,13 @@ export default function WalletConnectCard({
             <div className="rounded-xl border border-[var(--border-soft)] bg-[#040404]/40 px-3 py-2.5">
               <p className="text-[10px] text-[var(--sage)]/80 uppercase">SOL</p>
               <p className="text-sm font-semibold text-white mt-0.5">
-                {solBalance === null ? '—' : solBalance.toFixed(4)}
+                {solBalance === null ? '-' : solBalance.toFixed(4)}
               </p>
             </div>
             <div className="rounded-xl border border-[var(--border-soft)] bg-[#040404]/40 px-3 py-2.5">
               <p className="text-[10px] text-[var(--sage)]/80 uppercase">$SALVAZION</p>
               <p className="text-sm font-semibold text-[#8FD99A] mt-0.5">
-                {tokenBalance === null ? '—' : formatSalvazion(tokenBalance)}
+                {tokenBalance === null ? '-' : formatSalvazion(tokenBalance)}
               </p>
             </div>
           </div>

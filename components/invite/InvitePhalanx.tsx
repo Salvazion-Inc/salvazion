@@ -139,10 +139,10 @@ export default function InvitePhalanx({ onChanged, className = '' }: Props) {
       const shareResult = await shareInviteText(
         result.shareText,
         lang === 'en'
-          ? 'Join my Community — Salvazion'
+          ? 'Join my Community, Salvazion'
           : lang === 'pt'
-            ? 'Entre na minha Comunidade — Salvazion'
-            : 'Únete a mi Comunidad — Salvazion'
+            ? 'Entre na minha Comunidade, Salvazion'
+            : 'Únete a mi Comunidad, Salvazion'
       );
       setSuccess(
         shareResult === 'shared'

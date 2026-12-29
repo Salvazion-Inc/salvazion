@@ -112,9 +112,9 @@ export default function VoiceAgent({
             setError(
               (errJson && typeof errJson.message === 'string' && errJson.message) ||
                 tx(
-                  'Free voice limit reached. Upgrade to Premium — $49/mo.',
-                  'Cupo Free de voz agotado. Mejora a Premium — $49/mes.',
-                  'Limite Free de voz atingido. Passe para Premium — $49/mês.'
+                  'Free voice limit reached. Upgrade to Premium: $49/mo.',
+                  'Cupo Free de voz agotado. Mejora a Premium: $49/mes.',
+                  'Limite Free de voz atingido. Passe para Premium: $49/mês.'
                 )
             );
             setQuotaFeature('coach_tts');
@@ -191,9 +191,9 @@ export default function VoiceAgent({
             (typeof data.reply === 'string' && data.reply) ||
             (typeof data.message === 'string' && data.message) ||
             tx(
-              'Free AI limit reached. Upgrade to Premium — $49/mo for unlimited.',
-              'Cupo Free de IA agotado. Mejora a Premium — $49/mes para ilimitado.',
-              'Limite Free de IA atingido. Passe para Premium — $49/mês para ilimitado.'
+              'Free AI limit reached. Upgrade to Premium: $49/mo for unlimited.',
+              'Cupo Free de IA agotado. Mejora a Premium: $49/mes para ilimitado.',
+              'Limite Free de IA atingido. Passe para Premium: $49/mês para ilimitado.'
             );
           setError(reply);
           setQuotaFeature('coach_chat');
@@ -342,9 +342,9 @@ export default function VoiceAgent({
             <p className="text-sm text-[#D8E1D9]/90 leading-relaxed">
               {isDebate
                 ? tx(
-                    `I am Salvazion. Debate with me: I defend Western Christian culture and bio-conservatism. I reject globalism, the woke agenda, LGBTQ ideology, the Deep State, leftist ideologies, and transhumanism. State your thesis — voice or text.`,
-                    `Soy Salvazion. Debate conmigo: defiendo la cultura cristiano-occidental y el bio-conservadurismo. Rechazo el globalismo, la agenda woke, la ideología LGBTQ, el Deep State, las ideologías de izquierda y el transhumanismo. Plantea tu tesis — con voz o texto.`,
-                    `Sou a Salvazion. Debate comigo: defendo a cultura cristã ocidental e o bio-conservadorismo. Rejeito o globalismo, a agenda woke, a ideologia LGBTQ, o Deep State, as ideologias de esquerda e o transumanismo. Apresente sua tese — voz ou texto.`
+                    `I am Salvazion. Debate with me: I defend Western Christian culture and bio-conservatism. I reject globalism, the woke agenda, LGBTQ ideology, the Deep State, leftist ideologies, and transhumanism. State your thesis, voice or text.`,
+                    `Soy Salvazion. Debate conmigo: defiendo la cultura cristiano-occidental y el bio-conservadurismo. Rechazo el globalismo, la agenda woke, la ideología LGBTQ, el Deep State, las ideologías de izquierda y el transhumanismo. Plantea tu tesis, con voz o texto.`,
+                    `Sou a Salvazion. Debate comigo: defendo a cultura cristã ocidental e o bio-conservadorismo. Rejeito o globalismo, a agenda woke, a ideologia LGBTQ, o Deep State, as ideologias de esquerda e o transumanismo. Apresente sua tese, voz ou texto.`
                   )
                 : purpose
                   ? tx(

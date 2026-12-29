@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from 'react';
 import { signInWithGoogle } from '@/lib/auth/google-oauth';
-import { gisFailureBehavior, isGoogleGisEnabled, mountGoogleGisButton } from '@/lib/auth/google-gis';
+import { gisFailureBehavior, isGoogleGisEnabled, mountGoogleGisButton, observeGoogleGisButton, preloadGoogleGis } from '@/lib/auth/google-gis';
 import { safeNextPath } from '@/lib/auth/paths';
 import { useI18n } from '@/components/I18nProvider';
 import { mapAuthError } from '@/lib/auth/paths';
@@ -25,15 +25,40 @@ function GoogleGisButton({ next = '/hub/dashboard', className = '', onError, dis
   const ref = useRef<HTMLDivElement>(null);
   const [failed, setFailed] = useState(false);
   const [attempt, setAttempt] = useState(0);
+  const [ready, setReady] = useState(false);
+
+  // Reset the ready state before rendering a new GIS configuration, so a stale
+  // iframe container never shows as an empty gap.
+  const [rendered, setRendered] = useState({ disabled, lang, next, onError, attempt });
+  if (
+    rendered.disabled !== disabled ||
+    rendered.lang !== lang ||
+    rendered.next !== next ||
+    rendered.onError !== onError ||
+    rendered.attempt !== attempt
+  ) {
+    setRendered({ disabled, lang, next, onError, attempt });
+    setReady(false);
+  }
+
+  // Preload only the script, even before terms are accepted. GIS is initialized
+  // below, only after the user accepts the terms.
+  useEffect(() => {
+    preloadGoogleGis();
+  }, []);
 
   useEffect(() => {
     const el = ref.current;
-    if (!el || disabled) return;
+    if (!el || disabled || failed) return;
     let cancelled = false;
     el.innerHTML = '';
+    const stopObserving = observeGoogleGisButton(el, () => {
+      if (!cancelled) setReady(true);
+    });
     mountGoogleGisButton(el, {
       locale: lang,
       width: el.clientWidth,
+      isCancelled: () => cancelled,
       onSignedIn: () => {
         window.location.assign(safeNextPath(next, '/hub/dashboard'));
       },
@@ -43,8 +68,10 @@ function GoogleGisButton({ next = '/hub/dashboard', className = '', onError, dis
     });
     return () => {
       cancelled = true;
+      stopObserving();
+      el.innerHTML = '';
     };
-  }, [disabled, lang, next, onError, attempt]);
+  }, [disabled, failed, lang, next, onError, attempt]);
 
   // Script blocked / failed to load or initialize → clear error + retry.
   // gisFailureBehavior() is 'error_with_retry': never the Supabase OAuth redirect,
@@ -71,21 +98,33 @@ function GoogleGisButton({ next = '/hub/dashboard', className = '', onError, dis
     );
   }
 
-  if (disabled) {
-    return (
-      <button
-        type="button"
-        onClick={() => onError?.(t('auth.acceptTermsRequired'))}
-        className={`w-full inline-flex items-center justify-center gap-2 py-3 px-4 rounded-2xl border border-[var(--border-strong)] bg-white/[0.06] text-[#D8E1D9] text-sm font-semibold opacity-50 ${className}`}
-        aria-label={t('auth.continueWithGoogle')}
-      >
-        <GoogleLogo className="w-4 h-4 shrink-0" />
-        <span>{t('auth.continueWithGoogle')}</span>
-      </button>
-    );
-  }
+  const showGis = ready && !disabled;
 
-  return <div ref={ref} className={`w-full flex justify-center min-h-[44px] ${className}`} />;
+  // Same reserved height before accepting terms, while loading, and after GIS renders.
+  return (
+    <div className={`relative w-full h-[44px] ${className}`} aria-busy={!disabled && !ready}>
+      <div
+        ref={ref}
+        className={`w-full flex justify-center items-center h-[44px] ${showGis ? '' : 'invisible'}`}
+        aria-hidden={!showGis}
+        inert={!showGis}
+      />
+      {!showGis && (
+        <button
+          type="button"
+          onClick={() => {
+            if (disabled) onError?.(t('auth.acceptTermsRequired'));
+          }}
+          aria-disabled={disabled ? undefined : true}
+          className="absolute inset-0 w-full inline-flex items-center justify-center gap-2 px-4 rounded-2xl border border-[var(--border-strong)] bg-white/[0.06] text-[#D8E1D9] text-sm font-semibold opacity-50"
+          aria-label={t('auth.continueWithGoogle')}
+        >
+          <GoogleLogo className="w-4 h-4 shrink-0" />
+          <span>{t('auth.continueWithGoogle')}</span>
+        </button>
+      )}
+    </div>
+  );
 }
 
 /** Current path: Supabase OAuth redirect (default, flag off). */

@@ -74,6 +74,48 @@ export function loadGis(): Promise<GisApi> {
   return loader;
 }
 
+/** Download the GIS script only. Does not initialize GIS or render a sign-in button. */
+export function preloadGoogleGis(): void {
+  if (!isGoogleGisEnabled()) return;
+  void loadGis().catch(() => {
+    // The regular mount (after accepting terms) retries and shows the error state.
+  });
+}
+
+/**
+ * Notify once the Google button iframe exists and has loaded.
+ * Returns a cleanup function.
+ */
+export function observeGoogleGisButton(el: HTMLElement, onReady: () => void): () => void {
+  let stopped = false;
+  let frame: HTMLIFrameElement | null = null;
+
+  const stop = () => {
+    stopped = true;
+    observer.disconnect();
+    frame?.removeEventListener('load', onLoad);
+    frame = null;
+  };
+  const onLoad = () => {
+    if (stopped) return;
+    stop();
+    onReady();
+  };
+  const scan = () => {
+    if (stopped) return;
+    const found = el.querySelector('iframe');
+    if (!found || found === frame) return;
+    frame?.removeEventListener('load', onLoad);
+    frame = found;
+    frame.addEventListener('load', onLoad);
+  };
+
+  const observer = new MutationObserver(scan);
+  observer.observe(el, { childList: true, subtree: true });
+  scan();
+  return stop;
+}
+
 function toHex(buf: ArrayBuffer): string {
   return Array.from(new Uint8Array(buf))
     .map((b) => b.toString(16).padStart(2, '0'))
@@ -100,12 +142,15 @@ export async function mountGoogleGisButton(
     width?: number;
     onSignedIn: () => void;
     onError: (msg: string) => void;
+    isCancelled?: () => boolean;
   }
 ): Promise<void> {
   const clientId = googleGisClientId();
   if (!clientId) throw new Error('gis_disabled');
   const google = await loadGis();
   const nonce = await makeNonce();
+  // Terms were unchecked or the component changed while GIS was loading.
+  if (opts.isCancelled?.()) return;
 
   google.accounts.id.initialize({
     client_id: clientId,
@@ -113,6 +158,7 @@ export async function mountGoogleGisButton(
     use_fedcm_for_prompt: true,
     itp_support: true,
     callback: async (res: GisCredentialResponse) => {
+      if (opts.isCancelled?.()) return;
       if (!res.credential) {
         opts.onError('Google no devolvió credenciales');
         return;

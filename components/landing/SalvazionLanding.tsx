@@ -782,7 +782,7 @@ const copy = {
         'Physical Therapist and kinesiologist. Master in Physical Therapy, with diplomas in Rehabilitation, Exercise and Health. University professor and researcher in Human Functionality, Digital Health and Aquatic Therapy, with an international internship in Hydrotherapy. She led Chile’s “Choose Living Healthy” program; her greatest work is her family, husband and four children, while building as an entrepreneur. IDB Digital Health Champion, 2022.',
     },
     footer: {
-      copy: '© 2026 Salvazion, Inc. All rights reserved.',
+      copy: '© 2027 Salvazion, Inc. All rights reserved.',
       terms: 'Terms',
       privacy: 'Privacy',
     },
@@ -895,7 +895,7 @@ const copy = {
         'Kinesióloga. Magíster en Terapia Física y diplomados en Rehabilitación, Ejercicio y Salud. Docente e investigadora en Funcionalidad Humana, Salud Digital y Terapia Acuática, con pasantía internacional en Hidroterapia. Lideró “Elige Vivir Sano” del Ministerio de Salud; su mayor obra es su familia, esposo y cuatro hijos, mientras emprende. En 2022 el BID la nombró Campeona en Salud Digital.',
     },
     footer: {
-      copy: '© 2026 Salvazion, Inc. Todos los derechos reservados.',
+      copy: '© 2027 Salvazion, Inc. Todos los derechos reservados.',
       terms: 'Términos',
       privacy: 'Privacidad',
     },
@@ -1008,7 +1008,7 @@ const copy = {
         'Fisioterapeuta e cinesiologista. Mestre em Terapia Física, com diplomados em Reabilitação, Exercício e Saúde. Docente e pesquisadora em Funcionalidade Humana, Saúde Digital e Terapia Aquática, com estágio internacional em Hidroterapia. Liderou o “Elige Vivir Sano” do Ministério da Saúde; sua maior obra é a família, marido e quatro filhos, enquanto empreende. Em 2022 o BID nomeou-a Campeã em Saúde Digital.',
     },
     footer: {
-      copy: '© 2026 Salvazion, Inc. Todos os direitos reservados.',
+      copy: '© 2027 Salvazion, Inc. Todos os direitos reservados.',
       terms: 'Termos',
       privacy: 'Privacidade',
     },

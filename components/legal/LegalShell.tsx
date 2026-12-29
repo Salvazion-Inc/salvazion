@@ -15,7 +15,7 @@ const UI = {
     enter: 'Enter Salvazion',
     updated: 'Last updated',
     language: 'Language',
-    rights: '© 2026 Salvazion, Inc. All rights reserved.',
+    rights: '© 2027 Salvazion, Inc. All rights reserved.',
   },
   es: {
     legal: 'Legal',
@@ -24,7 +24,7 @@ const UI = {
     enter: 'Entrar a Salvazion',
     updated: 'Última actualización',
     language: 'Idioma',
-    rights: '© 2026 Salvazion, Inc. Todos los derechos reservados.',
+    rights: '© 2027 Salvazion, Inc. Todos los derechos reservados.',
   },
   pt: {
     legal: 'Legal',
@@ -33,7 +33,7 @@ const UI = {
     enter: 'Entrar na Salvazion',
     updated: 'Última atualização',
     language: 'Idioma',
-    rights: '© 2026 Salvazion, Inc. Todos os direitos reservados.',
+    rights: '© 2027 Salvazion, Inc. Todos os direitos reservados.',
   },
 } as const;
 

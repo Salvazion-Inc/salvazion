@@ -4,7 +4,7 @@
 
 ## 1. Aprenda os fundamentos
 
-* [Restaurar Salvação, Saúde e Liberdade à Pessoa Humana criada à imagem de Deus.](purpose.md)
+* [Restaurar a Salvação, a Saúde e a Liberdade à Humanidade, defendendo a Cultura Cristã Ocidental e o BioConservadorismo em uma Guerra Espiritual.](purpose.md)
 * [Guerra espiritual](spiritual-warfare.md)
 * [Cultura Cristã Ocidental](western-christian-culture.md)
 * [BioConservadorismo vs Transumanismo](bioconservatism-vs-transhumanism.md)

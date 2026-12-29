@@ -15,7 +15,7 @@ Bem-vindo, Green Lion King, à luta que não termina.
 
 Você não chegou aqui por acaso. Chegou para se colocar na brecha: onde a fé toca a carne, onde o espírito enfrenta o vendaval de um mundo desamarrado.
 
-**Restaurar Salvação, Saúde e Liberdade à Pessoa Humana criada à imagem de Deus.** Esse é o nosso propósito e a razão pela qual existimos.
+**Restaurar a Salvação, a Saúde e a Liberdade à Humanidade, defendendo a Cultura Cristã Ocidental e o BioConservadorismo em uma Guerra Espiritual.** Esse é o nosso propósito e a razão pela qual existimos.
 
 Este Welcome não é um folheto. É o caminho: da primeira convicção a um membro que ora, treina, se forma e sustenta a Plataforma.
 

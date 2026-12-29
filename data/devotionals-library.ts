@@ -5,7 +5,7 @@ import { Devotional } from '@/lib/types';
  * - Cultura Cristiano-Occidental
  * - BioConservadurismo
  * - Fe, Familia, Propósito, Salud y Libertad
- * - Restore Salvation, Health and Freedom to the Human Person created in the image of God
+ * - Restore Salvation, Health and Freedom to Humanity, defending Western Christian Culture and BioConservatism in a Spiritual Warfare
  */
 export const DEVOTIONALS_LIBRARY: Omit<Devotional, 'id' | 'date' | 'personalizedFor'>[] = [
   // === FE Y CONFIANZA ===

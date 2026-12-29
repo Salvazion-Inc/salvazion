@@ -2,7 +2,7 @@
 icon: crown
 cover: .gitbook/assets/Banner $Salvazion 2026.png
 coverY: 0
-description: Salvazion Premium: las 10 claves de Gratis más 9 profundidades. $49 / mes o $39 / mes anual.
+description: "Salvazion Premium: las 10 claves de Gratis más 9 profundidades. $49 / mes o $39 / mes anual."
 ---
 
 # Salvazion Premium

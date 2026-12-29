@@ -292,12 +292,9 @@ export default function SalvazionLanding({ blog }: { blog: LandingBlogData }) {
             id="hero-heading"
             className="font-display font-bold leading-[1.02] tracking-tight text-[clamp(1.45rem,5.6vw,3.75rem)] text-balance"
           >
-            {/* Three visual lines. Together they are the official purpose in this language. */}
+            {/* Two visual lines: short hero title in this language (subtitle removed, t261u). */}
             <span className="block neon-text">{titleLines[0]}</span>
             <span className="block neon-text">{titleLines[1]}</span>
-            <span className="mt-3 block text-[clamp(1rem,3.15vw,1.85rem)] font-medium leading-snug text-[var(--accent)] drop-shadow-[0_0_24px_rgba(143,217,154,0.35)] text-balance">
-              {titleLines[2]}
-            </span>
           </h1>
 
           <p className="mx-auto mt-7 max-w-none sm:max-w-xl text-[#D8E1D9]/92 leading-relaxed">

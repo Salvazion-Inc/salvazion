@@ -12,11 +12,17 @@ import {
   purposeSentence,
 } from '../lib/seo/config';
 
-test('home hero lines are the official purpose in each language', () => {
-  assert.equal(purposeHeroLines('en').join(' '), `${PURPOSE}.`);
-  assert.equal(purposeHeroLines('es').join(' '), `${PURPOSE_ES}.`);
-  assert.equal(purposeHeroLines('pt').join(' '), `${PURPOSE_PT}.`);
-  assert.equal(purposeHeroLines(undefined).join(' '), `${PURPOSE}.`);
+test('home hero title is the short two-line form, without the subtitle, in each language', () => {
+  assert.deepEqual([...purposeHeroLines('en')], ['Restore Salvation,', 'Health and Freedom']);
+  assert.deepEqual([...purposeHeroLines('es')], ['Restaurar Salvación,', 'Salud y Libertad']);
+  assert.deepEqual([...purposeHeroLines('pt')], ['Restaurar Salvação,', 'Saúde e Liberdade']);
+  assert.deepEqual([...purposeHeroLines(undefined)], ['Restore Salvation,', 'Health and Freedom']);
+  assert.equal(purposeHeroLines('en').join(' '), 'Restore Salvation, Health and Freedom');
+  assert.equal(purposeHeroLines('es').join(' '), 'Restaurar Salvación, Salud y Libertad');
+  assert.equal(purposeHeroLines('pt').join(' '), 'Restaurar Salvação, Saúde e Liberdade');
+  for (const lang of ['en', 'es', 'pt', undefined]) {
+    assert.equal(purposeHeroLines(lang).length, 2);
+  }
 });
 
 test('MTP title is the official purpose in each language', () => {

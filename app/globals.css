@@ -2309,3 +2309,9 @@ select:-webkit-autofill {
 #token {
   scroll-margin-top: 5rem;
 }
+
+/* Google's iframe uses a light document. Keep its surrounding area transparent on the dark page. */
+[data-google-gis] iframe {
+  color-scheme: light !important;
+  background-color: transparent !important;
+}

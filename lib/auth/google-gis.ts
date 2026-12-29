@@ -54,6 +54,21 @@ declare global {
 }
 
 let loader: Promise<GisApi> | null = null;
+let loaderScript: HTMLScriptElement | null = null;
+
+export const GIS_RENDER_TIMEOUT_MS = 8000;
+
+/** Drop a script load that hung, so a retry can request the script again. */
+export function resetPendingGoogleGis(): void {
+  if (typeof window === 'undefined' || window.google?.accounts?.id) return;
+  if (loaderScript) {
+    loaderScript.onload = null;
+    loaderScript.onerror = null;
+    loaderScript.remove();
+  }
+  loaderScript = null;
+  loader = null;
+}
 
 export function loadGis(): Promise<GisApi> {
   if (typeof window === 'undefined') return Promise.reject(new Error('no_window'));
@@ -61,12 +76,23 @@ export function loadGis(): Promise<GisApi> {
   if (loader) return loader;
   loader = new Promise<GisApi>((resolve, reject) => {
     const s = document.createElement('script');
+    loaderScript = s;
     s.src = GIS_SRC;
     s.async = true;
     s.defer = true;
-    s.onload = () => (window.google?.accounts?.id ? resolve(window.google) : reject(new Error('gis_unavailable')));
+    s.onload = () => {
+      loaderScript = null;
+      if (window.google?.accounts?.id) resolve(window.google);
+      else {
+        loader = null;
+        s.remove();
+        reject(new Error('gis_unavailable'));
+      }
+    };
     s.onerror = () => {
       loader = null;
+      loaderScript = null;
+      s.remove();
       reject(new Error('gis_load_failed'));
     };
     document.head.appendChild(s);
@@ -82,36 +108,60 @@ export function preloadGoogleGis(): void {
   });
 }
 
+export function hasGoogleGisSize(frame: Pick<HTMLElement, 'offsetWidth' | 'offsetHeight'> | null): boolean {
+  return !!frame && frame.offsetWidth > 0 && frame.offsetHeight > 0;
+}
+
+export function googleGisButtonWidth(width: number | undefined): number {
+  return Math.max(200, Math.min(400, Math.round(width || 320)));
+}
+
 /**
- * Notify once the Google button iframe exists and has loaded.
+ * Notify once the Google button iframe has loaded and has a non-zero size.
+ * The page is dark; matching the iframe to Google's light document keeps its
+ * background transparent instead of painting white corners.
  * Returns a cleanup function.
  */
 export function observeGoogleGisButton(el: HTMLElement, onReady: () => void): () => void {
   let stopped = false;
+  let loaded = false;
   let frame: HTMLIFrameElement | null = null;
 
   const stop = () => {
     stopped = true;
     observer.disconnect();
+    resize?.disconnect();
     frame?.removeEventListener('load', onLoad);
     frame = null;
   };
-  const onLoad = () => {
-    if (stopped) return;
+  const check = () => {
+    if (stopped || !loaded || !hasGoogleGisSize(frame)) return;
     stop();
     onReady();
   };
+  const onLoad = () => {
+    loaded = true;
+    check();
+  };
+  const resize = typeof ResizeObserver !== 'undefined' ? new ResizeObserver(check) : null;
+
   const scan = () => {
     if (stopped) return;
     const found = el.querySelector('iframe');
-    if (!found || found === frame) return;
+    if (!found || found === frame) {
+      check();
+      return;
+    }
     frame?.removeEventListener('load', onLoad);
+    resize?.disconnect();
     frame = found;
+    loaded = false;
     frame.addEventListener('load', onLoad);
+    resize?.observe(frame);
   };
 
   const observer = new MutationObserver(scan);
-  observer.observe(el, { childList: true, subtree: true });
+  observer.observe(el, { childList: true, subtree: true, attributes: true, attributeFilter: ['style'] });
   scan();
   return stop;
 }
@@ -195,7 +245,7 @@ export async function mountGoogleGisButton(
     size: 'large',
     text: 'continue_with',
     logo_alignment: 'center',
-    width: Math.max(200, Math.min(400, Math.round(opts.width || el.clientWidth || 320))),
+    width: googleGisButtonWidth(el.clientWidth || opts.width),
     locale: opts.locale,
   });
 }

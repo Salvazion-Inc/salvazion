@@ -18,30 +18,19 @@ export const PURPOSE_PT =
   'Restaurar a Salvação, a Saúde e a Liberdade à Humanidade, defendendo a Cultura Cristã Ocidental e o BioConservadorismo em uma Guerra Espiritual';
 
 /**
- * Home hero, three visual lines. Joined with spaces they are the official
- * sentence plus the period the surface adds. Do not rephrase a line.
+ * Home hero title, two visual lines (t261u).
+ * Short form of the purpose: the MTP v1.2.0 sentence itself (PURPOSE / PURPOSE_ES /
+ * PURPOSE_PT) is unchanged and still used by meta, OG, JsonLd and the MTP title.
  */
 export const PURPOSE_HERO_LINES = {
-  en: [
-    'Restore Salvation,',
-    'Health and Freedom',
-    'to Humanity, defending Western Christian Culture and BioConservatism in a Spiritual Warfare.',
-  ],
-  es: [
-    'Restaurar la Salvación,',
-    'la Salud y la Libertad',
-    'a la Humanidad, defendiendo la Cultura Cristiana Occidental y el BioConservadurismo en una Guerra Espiritual.',
-  ],
-  pt: [
-    'Restaurar a Salvação,',
-    'a Saúde e a Liberdade',
-    'à Humanidade, defendendo a Cultura Cristã Ocidental e o BioConservadorismo em uma Guerra Espiritual.',
-  ],
+  en: ['Restore Salvation,', 'Health and Freedom'],
+  es: ['Restaurar Salvación,', 'Salud y Libertad'],
+  pt: ['Restaurar Salvação,', 'Saúde e Liberdade'],
 } as const;
 
 export type PurposeLang = keyof typeof PURPOSE_HERO_LINES;
 
-export function purposeHeroLines(lang: string | undefined): readonly [string, string, string] {
+export function purposeHeroLines(lang: string | undefined): readonly [string, string] {
   if (lang === 'es') return PURPOSE_HERO_LINES.es;
   if (lang === 'pt') return PURPOSE_HERO_LINES.pt;
   return PURPOSE_HERO_LINES.en;
